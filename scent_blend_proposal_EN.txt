@@ -1,0 +1,199 @@
+Scent Blend
+
+Product Specification
+
+1. Purpose and Problem Statement
+
+The goal of Scent Blend is to provide a web application that recommends new perfumes by combining two perfumes the user already loves. The user selects two perfumes that exist in the dataset. The system encodes each perfume as a probabilistic cloud in a learned latent space, computes the region where the two clouds overlap, and recommends existing perfumes whose clouds lie closest to that overlap region.
+
+Existing perfume apps recommend items similar to a single reference perfume, or rely on simple note overlap counts. These methods fail in three ways. First, a user's taste is rarely captured by one perfume; it is better described by what two favorite perfumes have in common. Second, note-overlap methods treat related notes (for example, rose and peony) as unrelated, because they only match identical note names. Third, recommendation results are presented as flat lists with no explanation of why a perfume was chosen. Scent Blend addresses all three problems by modeling each perfume as a distribution with a Variational Autoencoder (VAE), defining taste as the overlap of two distributions, and visualizing the entire process as colored clouds that merge and dissolve into the result.
+
+2. Target Users and Primary Scenarios
+
+The intended audience includes perfume enthusiasts, collectors, and casual buyers who want to discover a new perfume that matches their established taste, as well as gift buyers who know two perfumes the recipient likes.
+
+Primary scenario: The user types the name of a favorite perfume into the search field. An autocomplete list appears below the field, showing matching perfumes from the dataset. The user selects one perfume, then repeats the process for a second perfume. When both selections are confirmed, the two perfumes appear as two colored clouds. The clouds drift toward each other and merge into a single blended cloud. The blended cloud then dissipates, and the recommended perfumes are revealed in its place, each with an explanation of the shared notes and accords that justify the recommendation.
+
+Secondary scenarios:
+
+• Exploration: The user replaces one of the two perfumes to observe how the overlap region and the results change.
+• Avoidance: The user marks notes they dislike, and recommendations near those notes are penalized.
+• Revisit: The user reopens a previous combination from local history.
+
+The experience is optimized for desktop and laptop browsers, with a responsive layout and a reduced visual mode for mobile devices.
+
+3. Core Functional Requirements
+
+Perfume Autocomplete Search
+
+The search field queries the perfume name index on every keystroke after a 150 ms debounce. Suggestions appear after one character is entered. Up to eight suggestions are shown in a dropdown list directly below the input field, ranked in the following order: exact prefix match on perfume name, prefix match on any word in the name, prefix match on brand name, then fuzzy match within an edit-distance tolerance. Each suggestion row displays the perfume name with the matched characters highlighted, the brand, the release year, and the concentration. Perfumes without note data are excluded from the index, because they cannot be encoded.
+
+Users can navigate suggestions with the Up and Down arrow keys, confirm with Enter, and close the list with Esc. Clicking a suggestion also confirms it. When no perfume matches, the dropdown shows the message "No matching perfume in the dataset" and does not allow free-text submission.
+
+Two-Slot Selection Tray
+
+The selection tray holds exactly two slots, labeled Perfume A and Perfume B. Confirming a suggestion fills the next empty slot and clears the search field. Each filled slot shows the perfume name, brand, the top three accords, and a remove button. Selecting the same perfume for both slots is blocked. The "Blend" button becomes active only when both slots are filled.
+
+Latent Cloud Encoding
+
+When the user presses "Blend", the system retrieves the precomputed latent distribution of each perfume: a mean vector and a diagonal variance vector produced by the VAE encoder. Encoding is precomputed offline for every perfume in the dataset, so no model inference is required at request time.
+
+Overlap Computation
+
+The overlap region of Perfume A and Perfume B is defined as the normalized product of their two Gaussian distributions. For each latent dimension, the blended variance is the inverse of the sum of the two inverse variances, and the blended mean is the variance-weighted average of the two means. The system also computes the Bhattacharyya coefficient between the two distributions. This coefficient, scaled from 0 to 1, is reported to the user as the "Overlap score".
+
+If the Overlap score falls below 0.05, the two perfumes are considered too different to overlap meaningfully. In that case, the system switches to bridge mode: the blended distribution is placed at the midpoint of the latent path between the two means, with a variance equal to the average of the two variances, and the UI labels the result as "Bridge recommendation" instead of "Overlap recommendation".
+
+Recommendation Ranking
+
+Every candidate perfume is scored by the KL divergence between its latent distribution and the blended distribution. A lower divergence means a closer match. The two input perfumes are excluded. The top 20 candidates are then re-ranked with a diversity rule (Maximal Marginal Relevance), so that flankers and variants of the same product line do not occupy all result positions. The final output contains five perfumes.
+
+Each recommended perfume displays a match percentage, the notes it shares with Perfume A, the notes it shares with Perfume B, the accords common to all three perfumes, and a one-line explanation generated from these shared attributes (for example, "Shares the musk and iris base of A and the bergamot opening of B").
+
+Dislike Filter
+
+The user can open a dislike panel and select notes to avoid. Each candidate perfume that contains a disliked note receives a penalty added to its KL score. Disliked notes are shown as small dark markers inside the visualization, so the user can see which region is being avoided.
+
+Cloud Visualization and Transition Sequence
+
+The visualization stage renders each perfume as a particle cloud in a three-dimensional view. Particles are sampled from the perfume's latent Gaussian distribution and projected into three dimensions using a PCA projection fitted on all perfume means. Each cloud contains 1,500 particles. The color of each cloud is derived from the perfume's dominant accord through a fixed accord-to-color palette (for example, Citrus to yellow, Woody to brown, Floral to pink, Fresh to light blue, Sweet to amber).
+
+The transition sequence has four phases.
+
+• Phase 1, Formation (0.0 to 1.2 s): The two selected perfume cards dissolve into particles. Particles gather into Cloud A on the left and Cloud B on the right, each in its own color.
+• Phase 2, Convergence (1.2 to 3.0 s): Both clouds drift toward the blended mean. Particles from the overlapping region brighten. Particle colors interpolate toward a mixed color weighted by the contribution of each perfume.
+• Phase 3, Merge (3.0 to 3.8 s): The two clouds collapse into a single blended cloud that matches the shape of the blended distribution. The Overlap score is displayed at the center.
+• Phase 4, Dissipation and Reveal (3.8 to 5.0 s): The blended cloud disperses outward and fades to zero opacity. As it clears, the five recommended perfumes are revealed at their projected latent positions, then slide into a ranked list of result cards.
+
+A "Skip animation" control is available during the whole sequence. When the operating system's reduced-motion setting is enabled, the sequence is replaced by a 0.3-second crossfade from the selection tray to the results.
+
+Interactive Result Space
+
+After the reveal, the user can rotate and zoom the three-dimensional view. Hovering over a result point highlights the corresponding result card, and the reverse is also true. Clicking a result card opens a detail panel showing the full note pyramid (top, middle, and base notes), main accords, rating, rating count, release year, and perfumer.
+
+History
+
+The last 20 combinations are saved locally. Each history entry stores the two input perfumes, the timestamp, and the five recommendations, and it can be reopened with one click. Reopening an entry replays the result view without the animation.
+
+4. Data Model and Application State
+
+Source Dataset
+
+The source is the Parfumo dataset published by TidyTuesday (parfumo_data_clean.csv). It contains 59,325 perfume records with the fields Name, Brand, Release_Year, Concentration, Rating_Value, Rating_Count, Main_Accords, Top_Notes, Middle_Notes, Base_Notes, Perfumers, and URL. 31,103 records contain all three note tiers, and 21,229 of those also contain main accords. Only records with all three note tiers are encoded.
+
+Note Vocabulary
+
+Note names are lowercased, trimmed, and merged through a synonym table (for example, "madagascar vanilla" is merged into "vanilla"). Notes that appear in fewer than 50 perfumes are removed. The resulting vocabulary contains about 549 notes. Each vocabulary entry stores noteId, canonicalName, aliases, and frequency.
+
+Perfume Input Vector
+
+Each perfume is represented as a multi-hot vector with three channels, one each for top, middle, and base notes. The vector length is three times the vocabulary size. Main accords are deliberately excluded from the input, so that accords can serve as independent evaluation labels.
+
+VAE Model
+
+The encoder is a multilayer perceptron with layer sizes 1,647 → 512 → 128, followed by two parallel output heads that produce the mean and the log-variance of a 16-dimensional latent Gaussian. The decoder mirrors the encoder and outputs a sigmoid probability for each input position. The training loss is the binary cross-entropy reconstruction loss plus a weighted KL divergence term between the posterior and a standard normal prior. The KL weight is increased linearly from 0 to 1 during the first 20 epochs to prevent posterior collapse. Ten percent of the encoded perfumes are held out for validation.
+
+Precomputed Perfume Record
+
+The offline pipeline produces one record per encoded perfume with the following attributes: perfumeId, name, brand, releaseYear, concentration, ratingValue, ratingCount, topNotes, middleNotes, baseNotes, mainAccords, dominantAccord, cloudColor, latentMean (16 values), latentLogVar (16 values), and projectedMean3D (3 values).
+
+Search Index Entry
+
+Contains perfumeId, normalizedName, nameTokens, normalizedBrand, and displayLabel.
+
+Blend Request
+
+Contains perfumeIdA, perfumeIdB, and dislikedNoteIds.
+
+Blend Result
+
+Contains blendId, perfumeIdA, perfumeIdB, mode (overlap or bridge), overlapScore, blendedMean, blendedVariance, a list of five recommendations, and createdAt. Each recommendation contains perfumeId, rank, klScore, matchPercent, sharedNotesWithA, sharedNotesWithB, commonAccords, explanation, and projectedPosition3D.
+
+Application State Machine
+
+The client moves through the following states:
+
+idle → searching → one_selected → searching → two_selected → computing → animating → result_shown
+
+• From one_selected or two_selected, removing a slot returns the state to the previous selection state.
+• From two_selected, pressing "Blend" moves the state to computing.
+• From computing, a successful response moves the state to animating, and a failed response moves it to error.
+• Within animating, the sub-states formation, convergence, merge, and dissipation run in order. "Skip animation" jumps directly to result_shown.
+• From result_shown, changing either slot returns the state to two_selected. "Start over" returns it to idle.
+• From error, "Retry" returns the state to computing, and "Cancel" returns it to two_selected.
+
+5. Storage and Data Handling
+
+The dataset, vocabulary, and precomputed perfume records are generated offline and shipped as static files (a Parquet file for perfume records and a NumPy array for latent parameters). They are loaded into server memory at startup.
+
+No user account is required. History and dislike settings persist only in the browser's localStorage. The server does not store user selections. Clearing history removes all locally stored combinations. Each history entry stores perfume identifiers and recommendation identifiers, not full perfume records, so a dataset update can refresh the displayed details.
+
+The model and precomputed records are versioned together. Each Blend Result includes the model version. When a history entry was created with an older model version, the UI marks it as "Generated by previous model" and offers a "Recompute" action.
+
+6. UX Layout and Information Architecture
+
+The interface is a single page with three vertical zones and no page navigation.
+
+The header includes the product name, a one-line caption ("Blend two favorites. Discover the third."), and a link to the about panel that explains the method.
+
+The top zone contains the search field and the two-slot selection tray. The autocomplete dropdown overlays the content directly below the search field. The tray shows Perfume A on the left and Perfume B on the right, with the "Blend" button between them.
+
+The central zone is the visualization stage. It occupies the full width and about 60 percent of the viewport height. Before blending, it shows a faint overview of all perfume means as background dust, colored by dominant accord, to communicate the size of the scent space. During blending, it hosts the cloud transition sequence. After blending, it becomes the interactive result space.
+
+The bottom zone shows the five result cards in rank order. On desktop, the cards are arranged in one horizontal row. On mobile, they stack vertically. Each card shows the rank, name, brand, match percentage, shared-note chips colored by source (A, B, or both), and a "Details" button.
+
+A collapsible side panel on the right holds the dislike filter and the history list.
+
+The interface supports dark and light themes. The dark theme is the default, because colored particle clouds have higher contrast against a dark background.
+
+7. Tech Stack and Quality Guidelines
+
+Offline data and model pipeline: Python, pandas for cleaning, TensorFlow/Keras for the VAE, and scikit-learn for the PCA projection and evaluation metrics.
+
+Backend: FastAPI serves two endpoints, GET /search?q= for autocomplete and POST /blend for recommendation. The autocomplete uses an in-memory prefix index combined with RapidFuzz for fuzzy matching. Blend computation uses NumPy vector operations over all perfume records.
+
+Frontend: Vite, React, and TypeScript. The cloud visualization is implemented with Three.js through react-three-fiber, using a GPU particle system with custom shaders for color interpolation and opacity fading. Card transitions use Framer Motion. State management uses Zustand with localStorage persistence. Styling uses Tailwind CSS.
+
+Deployment: The backend runs in a Docker container. The frontend is deployed as a static site.
+
+Performance targets: autocomplete response under 100 ms, blend response under 500 ms, and a stable 60 frames per second during the animation on a mid-range laptop.
+
+Model quality is validated offline with the following checks:
+
+• Accord hit rate: the proportion of recommendations that contain at least one accord shared by both input perfumes. Accords are not used during training.
+• Baseline comparison: the VAE method must outperform note-intersection counting and Jaccard similarity on the accord hit rate.
+• Latent dimension study: 2, 3, 8, 16, and 32 latent dimensions are compared to justify the choice of 16.
+
+Unit tests (pytest) cover note normalization, the Gaussian product, the Bhattacharyya coefficient, and the KL ranking. Frontend tests (Vitest and Testing Library) cover autocomplete keyboard navigation and state machine transitions.
+
+8. Edge Cases and Notes
+
+Selecting the same perfume for both slots is blocked, and the message "Choose two different perfumes" is displayed.
+
+Perfumes that share a name across brands or concentrations are shown as separate suggestions, distinguished by brand, year, and concentration.
+
+Perfumes without full note data do not appear in autocomplete. If a user searches for one, the dropdown states that the perfume exists but has insufficient note data.
+
+When the Overlap score is below 0.05, bridge mode is used, and the UI explains that the two perfumes have little in common.
+
+When the two input perfumes are nearly identical (Overlap score above 0.95), the results naturally resemble both inputs, and the UI suggests choosing a more different second perfume for discovery.
+
+When the dislike filter removes or penalizes most candidates, the system still returns the five best remaining perfumes and indicates that the filter is restricting the results.
+
+The dataset is English only. Hangul input returns no suggestions, and the dropdown displays a hint to type the perfume name in English.
+
+If WebGL is not available, the visualization falls back to a two-dimensional canvas rendering of the same clouds, using the first two PCA components.
+
+On mobile devices, the particle count is reduced to 600 per cloud to maintain frame rate.
+
+Notes describe marketing composition, not measured chemistry. Recommendations represent similarity in note space and are labeled accordingly. The application does not claim that a recommended perfume smells identical to the blend.
+
+The dataset is a community-sourced snapshot. Attribution to Parfumo and TidyTuesday is shown in the about panel, and commercial use requires a separate license review.
+
+9. Success Indicators
+
+Blend completion rate (sessions in which two perfumes are selected and a result is shown), detail-panel open rate on result cards, the share of users who change a slot to explore alternatives, and the share of users who skip the animation are critical usage metrics.
+
+Offline quality is measured by the accord hit rate relative to the baselines and by the validation reconstruction loss.
+
+Positive usability signals include finding a perfume within three keystrokes on average, a blend-to-result time under six seconds including the animation, and users reopening combinations from history.

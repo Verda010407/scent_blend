@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Pretendard", "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #0b0d14; color: #e6e8ef; }
+
+.light body, body.light { background: #f6f6f9; color: #1d2030; }
+
+mark { background: transparent; color: #ffd38a; font-weight: 700; }
+body.light mark { color: #b45309; }

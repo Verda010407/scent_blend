@@ -1,0 +1,58 @@
+{
+ "rose": [
+  "lily",
+  "violet",
+  "galbanum",
+  "white blossoms",
+  "aquatic",
+  "styrax"
+ ],
+ "lemon": [
+  "orange",
+  "tangerine",
+  "lime",
+  "bergamot",
+  "aldehydes",
+  "aniseed"
+ ],
+ "vanilla": [
+  "tonka bean",
+  "cocoa",
+  "citrus",
+  "gardenia",
+  "fruity",
+  "cashmeran"
+ ],
+ "oud": [
+  "benzoin",
+  "leather",
+  "styrax",
+  "opoponax",
+  "geranium",
+  "musk"
+ ],
+ "lavender": [
+  "artemisia",
+  "marine",
+  "sage",
+  "geranium",
+  "clary sage",
+  "rosemary"
+ ],
+ "coffee": [
+  "cocoa",
+  "honey",
+  "tobacco",
+  "black pepper",
+  "styrax",
+  "plum"
+ ],
+ "peony": [
+  "magnolia",
+  "freesia",
+  "cyclamen",
+  "raspberry",
+  "plum",
+  "green"
+ ]
+}

@@ -1,0 +1,65 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795605054.955111    4576 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795605056.209850    4576 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Epoch 1/30
+110/110 - 5s - 44ms/step - kl: 15.0447 - loss: 136.3359 - rec: 121.2912 - val_kl: 2.9348 - val_loss: 44.8368 - val_rec: 41.9020
+Epoch 2/30
+110/110 - 3s - 28ms/step - kl: 2.5682 - loss: 44.0619 - rec: 41.4937 - val_kl: 2.5129 - val_loss: 43.6105 - val_rec: 41.0976
+Epoch 3/30
+110/110 - 5s - 46ms/step - kl: 3.7151 - loss: 44.3164 - rec: 40.6014 - val_kl: 6.6935 - val_loss: 46.4678 - val_rec: 39.7743
+Epoch 4/30
+110/110 - 3s - 28ms/step - kl: 8.7758 - loss: 47.8131 - rec: 39.0373 - val_kl: 10.6665 - val_loss: 49.1958 - val_rec: 38.5293
+Epoch 5/30
+110/110 - 3s - 28ms/step - kl: 10.4867 - loss: 48.6080 - rec: 38.1213 - val_kl: 11.0033 - val_loss: 48.6526 - val_rec: 37.6493
+Epoch 6/30
+110/110 - 5s - 44ms/step - kl: 11.0197 - loss: 47.8048 - rec: 36.7852 - val_kl: 11.5139 - val_loss: 47.6359 - val_rec: 36.1220
+Epoch 7/30
+110/110 - 5s - 49ms/step - kl: 11.6509 - loss: 46.9679 - rec: 35.3170 - val_kl: 11.9502 - val_loss: 46.5679 - val_rec: 34.6177
+Epoch 8/30
+110/110 - 3s - 27ms/step - kl: 12.0649 - loss: 46.0893 - rec: 34.0244 - val_kl: 12.5906 - val_loss: 46.0400 - val_rec: 33.4494
+Epoch 9/30
+110/110 - 3s - 29ms/step - kl: 13.1688 - loss: 45.8659 - rec: 32.6971 - val_kl: 14.2922 - val_loss: 46.2172 - val_rec: 31.9249
+Epoch 10/30
+110/110 - 3s - 27ms/step - kl: 15.0376 - loss: 46.1145 - rec: 31.0769 - val_kl: 16.0362 - val_loss: 46.3787 - val_rec: 30.3425
+Epoch 11/30
+110/110 - 3s - 26ms/step - kl: 16.4384 - loss: 46.1216 - rec: 29.6832 - val_kl: 16.6454 - val_loss: 45.9424 - val_rec: 29.2970
+Epoch 12/30
+110/110 - 3s - 26ms/step - kl: 17.1164 - loss: 45.7174 - rec: 28.6011 - val_kl: 17.5162 - val_loss: 45.7635 - val_rec: 28.2473
+Epoch 13/30
+110/110 - 3s - 26ms/step - kl: 17.9239 - loss: 45.4614 - rec: 27.5376 - val_kl: 17.9399 - val_loss: 45.2995 - val_rec: 27.3596
+Epoch 14/30
+110/110 - 3s - 28ms/step - kl: 18.6366 - loss: 45.2704 - rec: 26.6339 - val_kl: 18.5961 - val_loss: 45.2606 - val_rec: 26.6646
+Epoch 15/30
+110/110 - 5s - 47ms/step - kl: 18.9950 - loss: 44.9595 - rec: 25.9645 - val_kl: 18.8529 - val_loss: 44.9788 - val_rec: 26.1259
+Epoch 16/30
+110/110 - 5s - 45ms/step - kl: 19.1836 - loss: 44.6007 - rec: 25.4171 - val_kl: 18.6737 - val_loss: 44.4863 - val_rec: 25.8126
+Epoch 17/30
+110/110 - 3s - 26ms/step - kl: 19.2164 - loss: 44.2017 - rec: 24.9853 - val_kl: 18.4102 - val_loss: 44.0351 - val_rec: 25.6249
+Epoch 18/30
+110/110 - 3s - 27ms/step - kl: 19.1655 - loss: 43.8389 - rec: 24.6734 - val_kl: 18.4832 - val_loss: 43.8899 - val_rec: 25.4067
+Epoch 19/30
+110/110 - 5s - 47ms/step - kl: 19.0316 - loss: 43.4566 - rec: 24.4250 - val_kl: 18.2939 - val_loss: 43.5738 - val_rec: 25.2799
+Epoch 20/30
+110/110 - 3s - 27ms/step - kl: 18.8594 - loss: 43.1027 - rec: 24.2433 - val_kl: 18.1950 - val_loss: 43.4057 - val_rec: 25.2107
+Epoch 21/30
+110/110 - 3s - 27ms/step - kl: 18.6865 - loss: 42.7652 - rec: 24.0787 - val_kl: 17.9330 - val_loss: 43.0285 - val_rec: 25.0955
+Epoch 22/30
+110/110 - 3s - 27ms/step - kl: 18.8280 - loss: 42.6540 - rec: 23.8261 - val_kl: 17.8672 - val_loss: 42.9115 - val_rec: 25.0443
+Epoch 23/30
+110/110 - 5s - 46ms/step - kl: 18.9758 - loss: 42.5722 - rec: 23.5964 - val_kl: 18.3622 - val_loss: 43.2517 - val_rec: 24.8895
+Epoch 24/30
+110/110 - 3s - 26ms/step - kl: 19.1811 - loss: 42.5784 - rec: 23.3973 - val_kl: 18.2743 - val_loss: 43.0813 - val_rec: 24.8070
+Epoch 25/30
+110/110 - 5s - 48ms/step - kl: 19.3554 - loss: 42.5367 - rec: 23.1814 - val_kl: 18.4513 - val_loss: 43.1051 - val_rec: 24.6538
+Epoch 26/30
+110/110 - 5s - 47ms/step - kl: 19.5571 - loss: 42.5397 - rec: 22.9826 - val_kl: 18.5256 - val_loss: 43.1157 - val_rec: 24.5901
+Epoch 27/30
+110/110 - 5s - 49ms/step - kl: 19.6981 - loss: 42.4661 - rec: 22.7680 - val_kl: 18.9226 - val_loss: 43.3632 - val_rec: 24.4406
+Epoch 28/30
+110/110 - 5s - 42ms/step - kl: 19.8378 - loss: 42.3997 - rec: 22.5619 - val_kl: 18.9862 - val_loss: 43.3963 - val_rec: 24.4101
+Epoch 29/30
+110/110 - 3s - 29ms/step - kl: 20.0245 - loss: 42.3792 - rec: 22.3546 - val_kl: 19.1042 - val_loss: 43.3509 - val_rec: 24.2467
+Epoch 30/30
+110/110 - 3s - 27ms/step - kl: 20.2047 - loss: 42.3552 - rec: 22.1506 - val_kl: 19.2799 - val_loss: 43.4094 - val_rec: 24.1295
+[dim=16] val_rec=24.130 val_kl=19.280 recall@10=0.674

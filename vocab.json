@@ -1,0 +1,4027 @@
+[
+ {
+  "noteId": 0,
+  "canonicalName": "musk",
+  "frequency": 14192,
+  "aliases": [
+   "musky notes",
+   "kashmiri musk",
+   "tonkin musk",
+   "tibetan musk",
+   "siberian musk",
+   "persian musk",
+   "egyptian musk",
+   "himalayan musk",
+   "arabian musk"
+  ]
+ },
+ {
+  "noteId": 1,
+  "canonicalName": "bergamot",
+  "frequency": 11898,
+  "aliases": [
+   "italian bergamot",
+   "calabrian bergamot",
+   "sicilian bergamot",
+   "french bergamot",
+   "amalfi bergamot",
+   "bergamot absolute",
+   "bergamot co2"
+  ]
+ },
+ {
+  "noteId": 2,
+  "canonicalName": "jasmine",
+  "frequency": 11357,
+  "aliases": [
+   "jasmine sambac",
+   "jasmine absolute",
+   "egyptian jasmine",
+   "grasse jasmine",
+   "jasmine sambac absolute",
+   "indian jasmine sambac",
+   "egyptian jasmine absolute",
+   "moroccan jasmine",
+   "indian jasmine sambac absolute"
+  ]
+ },
+ {
+  "noteId": 3,
+  "canonicalName": "sandalwood",
+  "frequency": 11241,
+  "aliases": [
+   "mysore sandalwood",
+   "australian sandalwood",
+   "indian sandalwood",
+   "new caledonian sandalwood",
+   "indonesian sandalwood",
+   "ceylonese sandalwood",
+   "sandalwood absolute",
+   "indian mysore sandalwood",
+   "sandalwood co2"
+  ]
+ },
+ {
+  "noteId": 4,
+  "canonicalName": "vanilla",
+  "frequency": 10347,
+  "aliases": [
+   "bourbon vanilla",
+   "vanilla absolute",
+   "bourbon vanilla absolute",
+   "tahitian vanilla",
+   "french vanilla",
+   "mexican vanilla",
+   "tahitian vanilla absolute",
+   "vanilla co2",
+   "ugandan vanilla"
+  ]
+ },
+ {
+  "noteId": 5,
+  "canonicalName": "rose",
+  "frequency": 9712,
+  "aliases": [
+   "bulgarian rose",
+   "turkish rose",
+   "damask rose",
+   "rose absolute",
+   "turkish rose absolute",
+   "moroccan rose",
+   "bulgarian rose absolute",
+   "damask rose absolute",
+   "grasse rose"
+  ]
+ },
+ {
+  "noteId": 6,
+  "canonicalName": "patchouli",
+  "frequency": 9707,
+  "aliases": [
+   "indonesian patchouli",
+   "indian patchouli",
+   "singapore patchouli",
+   "patchouli absolute",
+   "patchouli co2",
+   "sri lankan patchouli",
+   "madagascan patchouli"
+  ]
+ },
+ {
+  "noteId": 7,
+  "canonicalName": "amber",
+  "frequency": 9440,
+  "aliases": [
+   "amber notes",
+   "indian amber",
+   "tunisian amber",
+   "persian amber",
+   "amber absolute"
+  ]
+ },
+ {
+  "noteId": 8,
+  "canonicalName": "cedar",
+  "frequency": 9285,
+  "aliases": [
+   "cedarwood",
+   "virginia cedar",
+   "atlas cedar",
+   "texas cedar",
+   "lebanon cedar",
+   "french cedar",
+   "chinese cedar",
+   "canadian cedar",
+   "italian cedar"
+  ]
+ },
+ {
+  "noteId": 9,
+  "canonicalName": "vetiver",
+  "frequency": 5823,
+  "aliases": [
+   "haitian vetiver",
+   "bourbon vetiver",
+   "madagascan vetiver",
+   "tahitian vetiver",
+   "indian vetiver",
+   "brazilian vetiver",
+   "vetiver absolute",
+   "vetiver co2",
+   "egyptian vetiver"
+  ]
+ },
+ {
+  "noteId": 10,
+  "canonicalName": "mandarin",
+  "frequency": 5507,
+  "aliases": [
+   "mandarin orange",
+   "italian mandarin orange",
+   "sicilian mandarin orange",
+   "calabrian mandarin orange",
+   "madagascan mandarin orange",
+   "brazilian mandarin orange",
+   "spanish mandarin orange",
+   "japanese mandarin orange",
+   "indian mandarin orange",
+   "chinese mandarin orange"
+  ]
+ },
+ {
+  "noteId": 11,
+  "canonicalName": "lemon",
+  "frequency": 5367,
+  "aliases": [
+   "sicilian lemon",
+   "italian lemon",
+   "amalfi lemon",
+   "calabrian lemon",
+   "spanish lemon",
+   "french lemon",
+   "moroccan lemon",
+   "corsican lemon",
+   "african lemon"
+  ]
+ },
+ {
+  "noteId": 12,
+  "canonicalName": "tonka bean",
+  "frequency": 4395,
+  "aliases": [
+   "tonka bean absolute",
+   "venezuelan tonka bean",
+   "brazilian tonka bean",
+   "venezuelan tonka bean absolute",
+   "brazilian tonka bean absolute",
+   "mexican tonka bean",
+   "madagascan tonka bean",
+   "colombian tonka bean",
+   "indian tonka bean absolute"
+  ]
+ },
+ {
+  "noteId": 13,
+  "canonicalName": "orange blossom",
+  "frequency": 3841,
+  "aliases": [
+   "orange blossom absolute",
+   "african orange blossom",
+   "tunisian orange blossom",
+   "tunisian orange blossom absolute",
+   "moroccan orange blossom absolute",
+   "french orange blossom",
+   "egyptian orange blossom",
+   "sicilian orange blossom",
+   "spanish orange blossom absolute"
+  ]
+ },
+ {
+  "noteId": 14,
+  "canonicalName": "lavender",
+  "frequency": 3721,
+  "aliases": [
+   "french lavender",
+   "lavender absolute",
+   "bulgarian lavender",
+   "italian lavender",
+   "french lavender absolute",
+   "scottish lavender",
+   "kashmiri lavender",
+   "russian lavender"
+  ]
+ },
+ {
+  "noteId": 15,
+  "canonicalName": "iris",
+  "frequency": 3696,
+  "aliases": [
+   "florentine iris",
+   "florentine iris absolute",
+   "italian iris",
+   "french iris",
+   "french iris absolute",
+   "italian iris absolute",
+   "iris co2",
+   "lebanese iris",
+   "chinese iris absolute"
+  ]
+ },
+ {
+  "noteId": 16,
+  "canonicalName": "lily of the valley",
+  "frequency": 3618,
+  "aliases": [
+   "italian lily of the valley",
+   "japanese lily of the valley"
+  ]
+ },
+ {
+  "noteId": 17,
+  "canonicalName": "ylang-ylang",
+  "frequency": 3137,
+  "aliases": [
+   "madagascan ylang-ylang",
+   "ylang-ylang absolute",
+   "indonesian ylang-ylang",
+   "thai ylang-ylang",
+   "bourbon ylang-ylang",
+   "madagascan ylang-ylang absolute",
+   "tahitian ylang-ylang"
+  ]
+ },
+ {
+  "noteId": 18,
+  "canonicalName": "cardamom",
+  "frequency": 3017,
+  "aliases": [
+   "indian cardamom",
+   "cardamom absolute",
+   "sri lankan cardamom",
+   "cardamom co2",
+   "egyptian cardamom",
+   "african cardamom"
+  ]
+ },
+ {
+  "noteId": 19,
+  "canonicalName": "geranium",
+  "frequency": 2974,
+  "aliases": [
+   "egyptian geranium",
+   "bourbon geranium",
+   "madagascan geranium",
+   "geranium absolute",
+   "african geranium",
+   "chinese geranium",
+   "bulgarian geranium",
+   "moroccan geranium",
+   "egyptian bourbon geranium"
+  ]
+ },
+ {
+  "noteId": 20,
+  "canonicalName": "violet",
+  "frequency": 2932,
+  "aliases": [
+   "violet absolute",
+   "african violet",
+   "french violet",
+   "egyptian violet",
+   "italian violet",
+   "grasse violet"
+  ]
+ },
+ {
+  "noteId": 21,
+  "canonicalName": "grapefruit",
+  "frequency": 2893,
+  "aliases": [
+   "sicilian grapefruit",
+   "italian grapefruit",
+   "moroccan grapefruit",
+   "calabrian grapefruit",
+   "grapefruit absolute",
+   "chinese grapefruit",
+   "lebanese grapefruit"
+  ]
+ },
+ {
+  "noteId": 22,
+  "canonicalName": "pink pepper",
+  "frequency": 2883,
+  "aliases": [
+   "pink pepper co2",
+   "madagascan pink pepper",
+   "peruvian pink pepper",
+   "kenyan pink pepper",
+   "french pink pepper",
+   "brazilian pink pepper",
+   "indian pink pepper",
+   "chinese pink pepper"
+  ]
+ },
+ {
+  "noteId": 23,
+  "canonicalName": "oakmoss",
+  "frequency": 2814,
+  "aliases": [
+   "oakmoss absolute",
+   "italian oakmoss",
+   "moroccan oakmoss",
+   "indian oakmoss",
+   "french oakmoss"
+  ]
+ },
+ {
+  "noteId": 24,
+  "canonicalName": "white musk",
+  "frequency": 2644,
+  "aliases": []
+ },
+ {
+  "noteId": 25,
+  "canonicalName": "frankincense",
+  "frequency": 2571,
+  "aliases": [
+   "omani frankincense",
+   "ethiopian frankincense",
+   "frankincense absolute",
+   "african frankincense",
+   "frankincense co2 absolute",
+   "indian frankincense",
+   "frankincense co2",
+   "frankincense oil",
+   "persian frankincense"
+  ]
+ },
+ {
+  "noteId": 26,
+  "canonicalName": "orange",
+  "frequency": 2560,
+  "aliases": [
+   "brazilian orange",
+   "sicilian orange",
+   "italian orange",
+   "orange absolute",
+   "mexican orange",
+   "tunisian orange",
+   "spanish orange",
+   "chinese orange",
+   "calabrian orange"
+  ]
+ },
+ {
+  "noteId": 27,
+  "canonicalName": "leather",
+  "frequency": 2537,
+  "aliases": [
+   "russian leather",
+   "italian leather",
+   "spanish leather",
+   "english leather",
+   "kashmiri leather",
+   "french leather"
+  ]
+ },
+ {
+  "noteId": 28,
+  "canonicalName": "oud",
+  "frequency": 2513,
+  "aliases": [
+   "indian oud",
+   "cambodian oud",
+   "laotian oud",
+   "thai oud",
+   "indonesian oud",
+   "borneo oud",
+   "assam oud",
+   "chinese oud",
+   "vietnamese oud"
+  ]
+ },
+ {
+  "noteId": 29,
+  "canonicalName": "blackcurrant",
+  "frequency": 2318,
+  "aliases": [
+   "blackcurrant absolute",
+   "french blackcurrant",
+   "italian blackcurrant",
+   "english blackcurrant",
+   "blackcurrant co2",
+   "french blackcurrant absolute",
+   "egyptian blackcurrant"
+  ]
+ },
+ {
+  "noteId": 30,
+  "canonicalName": "woods",
+  "frequency": 2278,
+  "aliases": [
+   "woody notes",
+   "indian woods",
+   "arabian woods",
+   "indonesian woods"
+  ]
+ },
+ {
+  "noteId": 31,
+  "canonicalName": "peach",
+  "frequency": 2221,
+  "aliases": [
+   "italian peach",
+   "corsican peach"
+  ]
+ },
+ {
+  "noteId": 32,
+  "canonicalName": "cinnamon",
+  "frequency": 2184,
+  "aliases": [
+   "ceylon cinnamon",
+   "laotian cinnamon",
+   "madagascan cinnamon",
+   "cinnamon absolute",
+   "indonesian cinnamon"
+  ]
+ },
+ {
+  "noteId": 33,
+  "canonicalName": "neroli",
+  "frequency": 2123,
+  "aliases": [
+   "tunisian neroli",
+   "moroccan neroli",
+   "italian neroli",
+   "neroli absolute",
+   "sicilian neroli",
+   "french neroli",
+   "egyptian neroli",
+   "calabrian neroli",
+   "paraguayan neroli"
+  ]
+ },
+ {
+  "noteId": 34,
+  "canonicalName": "ambergris",
+  "frequency": 2069,
+  "aliases": [
+   "indian ambergris",
+   "ambergris absolute",
+   "irish ambergris",
+   "russian ambergris"
+  ]
+ },
+ {
+  "noteId": 35,
+  "canonicalName": "benzoin",
+  "frequency": 2010,
+  "aliases": [
+   "benzoin absolute",
+   "thai benzoin"
+  ]
+ },
+ {
+  "noteId": 36,
+  "canonicalName": "freesia",
+  "frequency": 2006,
+  "aliases": [
+   "freesia absolute",
+   "italian freesia"
+  ]
+ },
+ {
+  "noteId": 37,
+  "canonicalName": "nutmeg",
+  "frequency": 1939,
+  "aliases": [
+   "indonesian nutmeg",
+   "indian nutmeg",
+   "sri lankan nutmeg",
+   "spanish nutmeg",
+   "brazilian nutmeg",
+   "italian nutmeg",
+   "madagascan nutmeg",
+   "nutmeg absolute"
+  ]
+ },
+ {
+  "noteId": 38,
+  "canonicalName": "saffron",
+  "frequency": 1920,
+  "aliases": [
+   "persian saffron",
+   "italian saffron",
+   "saffron absolute",
+   "spanish saffron",
+   "kashmiri saffron",
+   "moroccan saffron",
+   "indonesian saffron",
+   "japanese saffron absolute"
+  ]
+ },
+ {
+  "noteId": 39,
+  "canonicalName": "tuberose",
+  "frequency": 1768,
+  "aliases": [
+   "tuberose absolute",
+   "indian tuberose",
+   "indian tuberose absolute",
+   "mexican tuberose",
+   "egyptian tuberose",
+   "grasse tuberose",
+   "french tuberose",
+   "grasse tuberose absolute",
+   "mexican tuberose absolute"
+  ]
+ },
+ {
+  "noteId": 40,
+  "canonicalName": "ginger",
+  "frequency": 1754,
+  "aliases": [
+   "madagascan ginger",
+   "chinese ginger",
+   "ginger co2",
+   "thai ginger",
+   "indian ginger",
+   "jamaican ginger",
+   "ginger absolute",
+   "laotian ginger",
+   "indonesian ginger"
+  ]
+ },
+ {
+  "noteId": 41,
+  "canonicalName": "labdanum",
+  "frequency": 1736,
+  "aliases": [
+   "labdanum absolute",
+   "spanish labdanum",
+   "french labdanum",
+   "spanish labdanum absolute"
+  ]
+ },
+ {
+  "noteId": 42,
+  "canonicalName": "raspberry",
+  "frequency": 1547,
+  "aliases": [
+   "italian raspberry",
+   "raspberry absolute",
+   "russian raspberry"
+  ]
+ },
+ {
+  "noteId": 43,
+  "canonicalName": "peony",
+  "frequency": 1510,
+  "aliases": [
+   "chinese peony"
+  ]
+ },
+ {
+  "noteId": 44,
+  "canonicalName": "apple",
+  "frequency": 1482,
+  "aliases": [
+   "italian apple",
+   "canadian apple"
+  ]
+ },
+ {
+  "noteId": 45,
+  "canonicalName": "heliotrope",
+  "frequency": 1464,
+  "aliases": [
+   "italian heliotrope",
+   "heliotrope absolute"
+  ]
+ },
+ {
+  "noteId": 46,
+  "canonicalName": "moss",
+  "frequency": 1458,
+  "aliases": [
+   "irish moss",
+   "spanish moss",
+   "moss absolute"
+  ]
+ },
+ {
+  "noteId": 47,
+  "canonicalName": "coriander",
+  "frequency": 1452,
+  "aliases": [
+   "russian coriander",
+   "french coriander",
+   "coriander co2",
+   "indian coriander",
+   "mexican coriander"
+  ]
+ },
+ {
+  "noteId": 48,
+  "canonicalName": "pear",
+  "frequency": 1429,
+  "aliases": [
+   "italian pear",
+   "african pear",
+   "english pear"
+  ]
+ },
+ {
+  "noteId": 49,
+  "canonicalName": "clove",
+  "frequency": 1407,
+  "aliases": [
+   "madagascan clove",
+   "indonesian clove",
+   "ceylonese clove",
+   "clove absolute"
+  ]
+ },
+ {
+  "noteId": 50,
+  "canonicalName": "magnolia",
+  "frequency": 1368,
+  "aliases": [
+   "chinese magnolia",
+   "magnolia absolute",
+   "italian magnolia",
+   "indian magnolia",
+   "mexican magnolia",
+   "french magnolia"
+  ]
+ },
+ {
+  "noteId": 51,
+  "canonicalName": "carnation",
+  "frequency": 1321,
+  "aliases": [
+   "french carnation",
+   "carnation absolute",
+   "egyptian carnation"
+  ]
+ },
+ {
+  "noteId": 52,
+  "canonicalName": "black pepper",
+  "frequency": 1313,
+  "aliases": [
+   "indian black pepper",
+   "indonesian black pepper",
+   "black pepper absolute"
+  ]
+ },
+ {
+  "noteId": 53,
+  "canonicalName": "gardenia",
+  "frequency": 1244,
+  "aliases": [
+   "brazilian gardenia",
+   "gardenia absolute",
+   "french gardenia",
+   "chinese gardenia co2",
+   "chinese gardenia",
+   "italian gardenia"
+  ]
+ },
+ {
+  "noteId": 54,
+  "canonicalName": "green",
+  "frequency": 1224,
+  "aliases": [
+   "green notes"
+  ]
+ },
+ {
+  "noteId": 55,
+  "canonicalName": "violet leaf",
+  "frequency": 1220,
+  "aliases": [
+   "violet leaf absolute",
+   "egyptian violet leaf absolute",
+   "egyptian violet leaf",
+   "italian violet leaf",
+   "grasse violet leaf",
+   "french violet leaf",
+   "french violet leaf absolute",
+   "moroccan violet leaf"
+  ]
+ },
+ {
+  "noteId": 56,
+  "canonicalName": "pepper",
+  "frequency": 1217,
+  "aliases": [
+   "madagascan pepper",
+   "madagascar pepper",
+   "bourbon pepper",
+   "indian pepper",
+   "jamaican pepper"
+  ]
+ },
+ {
+  "noteId": 57,
+  "canonicalName": "gaiac wood",
+  "frequency": 1163,
+  "aliases": [
+   "paraguayan gaiac wood",
+   "brazilian gaiac wood",
+   "colombian gaiac wood",
+   "peruvian gaiac wood",
+   "indonesian gaiac wood",
+   "gaiac wood absolute"
+  ]
+ },
+ {
+  "noteId": 58,
+  "canonicalName": "aldehydes",
+  "frequency": 1141,
+  "aliases": []
+ },
+ {
+  "noteId": 59,
+  "canonicalName": "mint",
+  "frequency": 1105,
+  "aliases": [
+   "moroccan mint",
+   "italian mint",
+   "mexican mint",
+   "brazilian mint",
+   "french mint",
+   "egyptian mint"
+  ]
+ },
+ {
+  "noteId": 60,
+  "canonicalName": "lime",
+  "frequency": 1102,
+  "aliases": [
+   "sicilian lime",
+   "italian lime",
+   "french lime",
+   "jamaican lime",
+   "brazilian lime",
+   "african lime",
+   "spanish lime",
+   "calabrian lime",
+   "australian lime"
+  ]
+ },
+ {
+  "noteId": 61,
+  "canonicalName": "pineapple",
+  "frequency": 1083,
+  "aliases": [
+   "brazilian pineapple",
+   "african pineapple"
+  ]
+ },
+ {
+  "noteId": 62,
+  "canonicalName": "rosemary",
+  "frequency": 1070,
+  "aliases": [
+   "moroccan rosemary",
+   "italian rosemary",
+   "tunisian rosemary",
+   "spanish rosemary",
+   "rosemary absolute"
+  ]
+ },
+ {
+  "noteId": 63,
+  "canonicalName": "basil",
+  "frequency": 1068,
+  "aliases": [
+   "egyptian basil",
+   "thai basil",
+   "basil absolute"
+  ]
+ },
+ {
+  "noteId": 64,
+  "canonicalName": "plum",
+  "frequency": 1059,
+  "aliases": [
+   "chinese plum",
+   "italian plum"
+  ]
+ },
+ {
+  "noteId": 65,
+  "canonicalName": "galbanum",
+  "frequency": 1019,
+  "aliases": [
+   "persian galbanum",
+   "spanish galbanum",
+   "turkish galbanum",
+   "indian galbanum"
+  ]
+ },
+ {
+  "noteId": 66,
+  "canonicalName": "sage",
+  "frequency": 994,
+  "aliases": [
+   "french sage",
+   "sage absolute",
+   "russian sage",
+   "italian sage"
+  ]
+ },
+ {
+  "noteId": 67,
+  "canonicalName": "tobacco",
+  "frequency": 944,
+  "aliases": [
+   "tobacco absolute",
+   "virginia tobacco",
+   "turkish tobacco",
+   "bourbon tobacco",
+   "brazilian tobacco",
+   "turkish tobacco absolute",
+   "indonesian tobacco",
+   "french tobacco",
+   "paraguayan tobacco"
+  ]
+ },
+ {
+  "noteId": 68,
+  "canonicalName": "petitgrain",
+  "frequency": 906,
+  "aliases": [
+   "italian petitgrain",
+   "tunisian petitgrain",
+   "sicilian petitgrain",
+   "moroccan petitgrain",
+   "petitgrain absolute"
+  ]
+ },
+ {
+  "noteId": 69,
+  "canonicalName": "clary sage",
+  "frequency": 892,
+  "aliases": [
+   "french clary sage",
+   "clary sage absolute",
+   "french clary sage absolute",
+   "russian clary sage"
+  ]
+ },
+ {
+  "noteId": 70,
+  "canonicalName": "rosewood",
+  "frequency": 845,
+  "aliases": [
+   "brazilian rosewood",
+   "indian rosewood",
+   "italian rosewood"
+  ]
+ },
+ {
+  "noteId": 71,
+  "canonicalName": "lily",
+  "frequency": 839,
+  "aliases": [
+   "kenyan lily"
+  ]
+ },
+ {
+  "noteId": 72,
+  "canonicalName": "myrrh",
+  "frequency": 838,
+  "aliases": [
+   "ethiopian myrrh",
+   "indian myrrh",
+   "arabian myrrh",
+   "myrrh absolute",
+   "chinese myrrh",
+   "african myrrh",
+   "egyptian myrrh",
+   "omani myrrh"
+  ]
+ },
+ {
+  "noteId": 73,
+  "canonicalName": "honey",
+  "frequency": 837,
+  "aliases": [
+   "honey absolute",
+   "english honey",
+   "laotian honey",
+   "italian honey",
+   "french honey"
+  ]
+ },
+ {
+  "noteId": 74,
+  "canonicalName": "orchid",
+  "frequency": 815,
+  "aliases": [
+   "brazilian orchid"
+  ]
+ },
+ {
+  "noteId": 75,
+  "canonicalName": "citrus",
+  "frequency": 796,
+  "aliases": [
+   "citrus notes"
+  ]
+ },
+ {
+  "noteId": 76,
+  "canonicalName": "caramel",
+  "frequency": 767,
+  "aliases": [
+   "turkish caramel"
+  ]
+ },
+ {
+  "noteId": 77,
+  "canonicalName": "osmanthus",
+  "frequency": 740,
+  "aliases": [
+   "osmanthus absolute",
+   "chinese osmanthus",
+   "chinese osmanthus absolute",
+   "japanese osmanthus",
+   "japanese osmanthus absolute",
+   "himalayan osmanthus",
+   "tibetan osmanthus",
+   "italian osmanthus"
+  ]
+ },
+ {
+  "noteId": 78,
+  "canonicalName": "cashmere wood",
+  "frequency": 722,
+  "aliases": []
+ },
+ {
+  "noteId": 79,
+  "canonicalName": "cypress",
+  "frequency": 707,
+  "aliases": [
+   "italian cypress",
+   "french cypress",
+   "cypress absolute",
+   "spanish cypress"
+  ]
+ },
+ {
+  "noteId": 80,
+  "canonicalName": "cyclamen",
+  "frequency": 703,
+  "aliases": []
+ },
+ {
+  "noteId": 81,
+  "canonicalName": "spices",
+  "frequency": 702,
+  "aliases": [
+   "indian spices",
+   "arabian spices",
+   "cambodian spices",
+   "vietnamese spices"
+  ]
+ },
+ {
+  "noteId": 82,
+  "canonicalName": "floral",
+  "frequency": 676,
+  "aliases": [
+   "floral notes"
+  ]
+ },
+ {
+  "noteId": 83,
+  "canonicalName": "coconut",
+  "frequency": 675,
+  "aliases": [
+   "coconut co2",
+   "thai coconut",
+   "coconut absolute"
+  ]
+ },
+ {
+  "noteId": 84,
+  "canonicalName": "orris root",
+  "frequency": 640,
+  "aliases": [
+   "italian orris root",
+   "orris root co2",
+   "french orris root"
+  ]
+ },
+ {
+  "noteId": 85,
+  "canonicalName": "marine",
+  "frequency": 617,
+  "aliases": [
+   "marine notes"
+  ]
+ },
+ {
+  "noteId": 86,
+  "canonicalName": "mimosa",
+  "frequency": 609,
+  "aliases": [
+   "mimosa absolute",
+   "french mimosa",
+   "moroccan mimosa absolute",
+   "moroccan mimosa",
+   "grasse mimosa absolute",
+   "indian mimosa absolute",
+   "egyptian mimosa"
+  ]
+ },
+ {
+  "noteId": 87,
+  "canonicalName": "elemi resin",
+  "frequency": 605,
+  "aliases": []
+ },
+ {
+  "noteId": 88,
+  "canonicalName": "hyacinth",
+  "frequency": 598,
+  "aliases": []
+ },
+ {
+  "noteId": 89,
+  "canonicalName": "lychee",
+  "frequency": 586,
+  "aliases": [
+   "thai lychee"
+  ]
+ },
+ {
+  "noteId": 90,
+  "canonicalName": "aquatic",
+  "frequency": 567,
+  "aliases": [
+   "aquatic notes"
+  ]
+ },
+ {
+  "noteId": 91,
+  "canonicalName": "bitter orange",
+  "frequency": 553,
+  "aliases": [
+   "sicilian bitter orange",
+   "italian bitter orange",
+   "spanish bitter orange",
+   "brazilian bitter orange",
+   "egyptian bitter orange",
+   "paraguayan bitter orange",
+   "bitter orange absolute",
+   "calabrian bitter orange",
+   "african bitter orange"
+  ]
+ },
+ {
+  "noteId": 92,
+  "canonicalName": "lotus",
+  "frequency": 552,
+  "aliases": [
+   "lotus absolute"
+  ]
+ },
+ {
+  "noteId": 93,
+  "canonicalName": "juniper",
+  "frequency": 550,
+  "aliases": [
+   "himalayan juniper",
+   "bulgarian juniper",
+   "italian juniper"
+  ]
+ },
+ {
+  "noteId": 94,
+  "canonicalName": "civet",
+  "frequency": 543,
+  "aliases": [
+   "civet absolute",
+   "indian civet",
+   "indian civet absolute",
+   "ethiopian civet"
+  ]
+ },
+ {
+  "noteId": 95,
+  "canonicalName": "cistus",
+  "frequency": 531,
+  "aliases": [
+   "cistus absolute",
+   "spanish cistus",
+   "spanish cistus absolute",
+   "omani cistus",
+   "french cistus",
+   "corsican cistus",
+   "moroccan cistus absolute"
+  ]
+ },
+ {
+  "noteId": 96,
+  "canonicalName": "apricot",
+  "frequency": 529,
+  "aliases": []
+ },
+ {
+  "noteId": 97,
+  "canonicalName": "almond",
+  "frequency": 528,
+  "aliases": [
+   "sicilian almond",
+   "italian almond",
+   "persian almond"
+  ]
+ },
+ {
+  "noteId": 98,
+  "canonicalName": "narcissus",
+  "frequency": 525,
+  "aliases": [
+   "narcissus absolute",
+   "french narcissus absolute",
+   "french narcissus",
+   "spanish narcissus"
+  ]
+ },
+ {
+  "noteId": 99,
+  "canonicalName": "white blossoms",
+  "frequency": 515,
+  "aliases": []
+ },
+ {
+  "noteId": 100,
+  "canonicalName": "fruity",
+  "frequency": 514,
+  "aliases": [
+   "fruity notes"
+  ]
+ },
+ {
+  "noteId": 101,
+  "canonicalName": "honeysuckle",
+  "frequency": 513,
+  "aliases": [
+   "japanese honeysuckle",
+   "italian honeysuckle"
+  ]
+ },
+ {
+  "noteId": 102,
+  "canonicalName": "juniper berry",
+  "frequency": 498,
+  "aliases": [
+   "juniper berry co2"
+  ]
+ },
+ {
+  "noteId": 103,
+  "canonicalName": "green apple",
+  "frequency": 497,
+  "aliases": [
+   "italian green apple"
+  ]
+ },
+ {
+  "noteId": 104,
+  "canonicalName": "tangerine",
+  "frequency": 496,
+  "aliases": [
+   "sicilian tangerine",
+   "moroccan tangerine",
+   "brazilian tangerine"
+  ]
+ },
+ {
+  "noteId": 105,
+  "canonicalName": "thyme",
+  "frequency": 493,
+  "aliases": [
+   "thyme absolute"
+  ]
+ },
+ {
+  "noteId": 106,
+  "canonicalName": "melon",
+  "frequency": 492,
+  "aliases": [
+   "persian melon"
+  ]
+ },
+ {
+  "noteId": 107,
+  "canonicalName": "citrus fruits",
+  "frequency": 486,
+  "aliases": [
+   "italian citrus fruits",
+   "sicilian citrus fruits",
+   "brazilian citrus fruits",
+   "french citrus fruits",
+   "spanish citrus fruits",
+   "citrus fruits absolute"
+  ]
+ },
+ {
+  "noteId": 108,
+  "canonicalName": "lilac",
+  "frequency": 482,
+  "aliases": [
+   "english lilac",
+   "lilac absolute"
+  ]
+ },
+ {
+  "noteId": 109,
+  "canonicalName": "praliné",
+  "frequency": 480,
+  "aliases": []
+ },
+ {
+  "noteId": 110,
+  "canonicalName": "cashmeran",
+  "frequency": 446,
+  "aliases": []
+ },
+ {
+  "noteId": 111,
+  "canonicalName": "ambroxan",
+  "frequency": 439,
+  "aliases": []
+ },
+ {
+  "noteId": 112,
+  "canonicalName": "coffee",
+  "frequency": 437,
+  "aliases": [
+   "coffee absolute",
+   "coffee co2",
+   "turkish coffee",
+   "jamaican coffee",
+   "brazilian coffee",
+   "colombian coffee",
+   "arabian coffee",
+   "brazilian coffee absolute",
+   "ethiopian coffee"
+  ]
+ },
+ {
+  "noteId": 113,
+  "canonicalName": "styrax",
+  "frequency": 437,
+  "aliases": [
+   "styrax absolute",
+   "indonesian styrax",
+   "japanese styrax"
+  ]
+ },
+ {
+  "noteId": 114,
+  "canonicalName": "aniseed",
+  "frequency": 435,
+  "aliases": []
+ },
+ {
+  "noteId": 115,
+  "canonicalName": "frangipani",
+  "frequency": 430,
+  "aliases": [
+   "frangipani absolute",
+   "thai frangipani",
+   "indian frangipani",
+   "mexican frangipani",
+   "venezuelan frangipani"
+  ]
+ },
+ {
+  "noteId": 116,
+  "canonicalName": "passion fruit",
+  "frequency": 403,
+  "aliases": [
+   "brazilian passion fruit",
+   "peruvian passion fruit"
+  ]
+ },
+ {
+  "noteId": 117,
+  "canonicalName": "amberwood",
+  "frequency": 401,
+  "aliases": []
+ },
+ {
+  "noteId": 118,
+  "canonicalName": "suede",
+  "frequency": 394,
+  "aliases": [
+   "italian suede"
+  ]
+ },
+ {
+  "noteId": 119,
+  "canonicalName": "tarragon",
+  "frequency": 394,
+  "aliases": []
+ },
+ {
+  "noteId": 120,
+  "canonicalName": "strawberry",
+  "frequency": 385,
+  "aliases": [
+   "italian strawberry",
+   "french strawberry"
+  ]
+ },
+ {
+  "noteId": 121,
+  "canonicalName": "rhubarb",
+  "frequency": 384,
+  "aliases": [
+   "chinese rhubarb"
+  ]
+ },
+ {
+  "noteId": 122,
+  "canonicalName": "yuzu",
+  "frequency": 363,
+  "aliases": [
+   "japanese yuzu"
+  ]
+ },
+ {
+  "noteId": 123,
+  "canonicalName": "artemisia",
+  "frequency": 360,
+  "aliases": [
+   "moroccan artemisia"
+  ]
+ },
+ {
+  "noteId": 124,
+  "canonicalName": "cocoa",
+  "frequency": 356,
+  "aliases": [
+   "cocoa absolute",
+   "french cocoa"
+  ]
+ },
+ {
+  "noteId": 125,
+  "canonicalName": "may rose",
+  "frequency": 353,
+  "aliases": [
+   "may rose absolute"
+  ]
+ },
+ {
+  "noteId": 126,
+  "canonicalName": "blackberry",
+  "frequency": 351,
+  "aliases": []
+ },
+ {
+  "noteId": 127,
+  "canonicalName": "blond woods",
+  "frequency": 347,
+  "aliases": []
+ },
+ {
+  "noteId": 128,
+  "canonicalName": "cumin",
+  "frequency": 347,
+  "aliases": [
+   "egyptian cumin",
+   "cumin absolute"
+  ]
+ },
+ {
+  "noteId": 129,
+  "canonicalName": "green tea",
+  "frequency": 345,
+  "aliases": [
+   "japanese green tea",
+   "green tea absolute",
+   "chinese green tea"
+  ]
+ },
+ {
+  "noteId": 130,
+  "canonicalName": "rum",
+  "frequency": 339,
+  "aliases": [
+   "rum absolute",
+   "jamaican rum co2",
+   "jamaican rum",
+   "rum co2",
+   "paraguayan rum"
+  ]
+ },
+ {
+  "noteId": 131,
+  "canonicalName": "cypriol",
+  "frequency": 333,
+  "aliases": [
+   "indian cypriol",
+   "ceylonese cypriol"
+  ]
+ },
+ {
+  "noteId": 132,
+  "canonicalName": "star anise",
+  "frequency": 332,
+  "aliases": [
+   "vietnamese star anise"
+  ]
+ },
+ {
+  "noteId": 133,
+  "canonicalName": "opoponax",
+  "frequency": 322,
+  "aliases": [
+   "opoponax absolute"
+  ]
+ },
+ {
+  "noteId": 134,
+  "canonicalName": "fig",
+  "frequency": 321,
+  "aliases": [
+   "italian fig"
+  ]
+ },
+ {
+  "noteId": 135,
+  "canonicalName": "blood orange",
+  "frequency": 316,
+  "aliases": [
+   "sicilian blood orange",
+   "italian blood orange",
+   "calabrian blood orange"
+  ]
+ },
+ {
+  "noteId": 136,
+  "canonicalName": "water lily",
+  "frequency": 301,
+  "aliases": []
+ },
+ {
+  "noteId": 137,
+  "canonicalName": "mango",
+  "frequency": 297,
+  "aliases": [
+   "brazilian mango",
+   "thai mango"
+  ]
+ },
+ {
+  "noteId": 138,
+  "canonicalName": "tea",
+  "frequency": 295,
+  "aliases": [
+   "ceylon tea",
+   "tea absolute",
+   "japanese tea",
+   "assam tea",
+   "himalayan tea",
+   "indian tea"
+  ]
+ },
+ {
+  "noteId": 139,
+  "canonicalName": "white amber",
+  "frequency": 295,
+  "aliases": []
+ },
+ {
+  "noteId": 140,
+  "canonicalName": "spicy",
+  "frequency": 294,
+  "aliases": [
+   "spicy notes"
+  ]
+ },
+ {
+  "noteId": 141,
+  "canonicalName": "davana",
+  "frequency": 294,
+  "aliases": [
+   "davana absolute"
+  ]
+ },
+ {
+  "noteId": 142,
+  "canonicalName": "green leaves",
+  "frequency": 293,
+  "aliases": []
+ },
+ {
+  "noteId": 143,
+  "canonicalName": "castoreum",
+  "frequency": 291,
+  "aliases": [
+   "castoreum absolute",
+   "russian castoreum",
+   "canadian castoreum"
+  ]
+ },
+ {
+  "noteId": 144,
+  "canonicalName": "ambrette seed",
+  "frequency": 281,
+  "aliases": [
+   "ambrette seed absolute",
+   "peruvian ambrette seed absolute",
+   "peruvian ambrette seed",
+   "indian ambrette seed",
+   "australian ambrette seed"
+  ]
+ },
+ {
+  "noteId": 145,
+  "canonicalName": "watermelon",
+  "frequency": 280,
+  "aliases": []
+ },
+ {
+  "noteId": 146,
+  "canonicalName": "pink grapefruit",
+  "frequency": 279,
+  "aliases": [
+   "mexican pink grapefruit",
+   "sicilian pink grapefruit"
+  ]
+ },
+ {
+  "noteId": 147,
+  "canonicalName": "pine",
+  "frequency": 277,
+  "aliases": [
+   "scottish pine",
+   "russian pine",
+   "canadian pine",
+   "pine absolute",
+   "siberian pine absolute",
+   "french pine"
+  ]
+ },
+ {
+  "noteId": 148,
+  "canonicalName": "tolu balm",
+  "frequency": 275,
+  "aliases": [
+   "colombian tolu balm",
+   "tolu balm absolute",
+   "salvadorian tolu balm",
+   "peruvian tolu balm"
+  ]
+ },
+ {
+  "noteId": 149,
+  "canonicalName": "red fruits",
+  "frequency": 264,
+  "aliases": []
+ },
+ {
+  "noteId": 150,
+  "canonicalName": "pimento",
+  "frequency": 263,
+  "aliases": [
+   "indonesian pimento"
+  ]
+ },
+ {
+  "noteId": 151,
+  "canonicalName": "tiaré",
+  "frequency": 255,
+  "aliases": [
+   "tiaré absolute"
+  ]
+ },
+ {
+  "noteId": 152,
+  "canonicalName": "tagetes",
+  "frequency": 253,
+  "aliases": [
+   "chinese tagetes"
+  ]
+ },
+ {
+  "noteId": 153,
+  "canonicalName": "precious woods",
+  "frequency": 250,
+  "aliases": []
+ },
+ {
+  "noteId": 154,
+  "canonicalName": "birch",
+  "frequency": 246,
+  "aliases": [
+   "italian birch",
+   "siberian birch",
+   "russian birch"
+  ]
+ },
+ {
+  "noteId": 155,
+  "canonicalName": "vervain",
+  "frequency": 243,
+  "aliases": [
+   "vervain co2"
+  ]
+ },
+ {
+  "noteId": 156,
+  "canonicalName": "red berries",
+  "frequency": 243,
+  "aliases": []
+ },
+ {
+  "noteId": 157,
+  "canonicalName": "green mandarin orange",
+  "frequency": 242,
+  "aliases": [
+   "italian green mandarin orange",
+   "brazilian green mandarin orange",
+   "calabrian green mandarin orange",
+   "sicilian green mandarin orange"
+  ]
+ },
+ {
+  "noteId": 158,
+  "canonicalName": "caraway",
+  "frequency": 235,
+  "aliases": []
+ },
+ {
+  "noteId": 159,
+  "canonicalName": "cherry",
+  "frequency": 234,
+  "aliases": [
+   "turkish cherry"
+  ]
+ },
+ {
+  "noteId": 160,
+  "canonicalName": "provençal lavender",
+  "frequency": 231,
+  "aliases": [
+   "provençal lavender absolute"
+  ]
+ },
+ {
+  "noteId": 161,
+  "canonicalName": "pomegranate",
+  "frequency": 228,
+  "aliases": []
+ },
+ {
+  "noteId": 162,
+  "canonicalName": "peppermint",
+  "frequency": 227,
+  "aliases": [
+   "brazilian peppermint"
+  ]
+ },
+ {
+  "noteId": 163,
+  "canonicalName": "citron",
+  "frequency": 226,
+  "aliases": [
+   "italian citron",
+   "sicilian citron",
+   "calabrian citron",
+   "corsican citron"
+  ]
+ },
+ {
+  "noteId": 164,
+  "canonicalName": "peru balsam",
+  "frequency": 223,
+  "aliases": [
+   "peru balsam absolute"
+  ]
+ },
+ {
+  "noteId": 165,
+  "canonicalName": "chamomile",
+  "frequency": 220,
+  "aliases": [
+   "moroccan chamomile"
+  ]
+ },
+ {
+  "noteId": 166,
+  "canonicalName": "ambrette",
+  "frequency": 217,
+  "aliases": []
+ },
+ {
+  "noteId": 167,
+  "canonicalName": "fig leaf",
+  "frequency": 217,
+  "aliases": []
+ },
+ {
+  "noteId": 168,
+  "canonicalName": "ambrox",
+  "frequency": 215,
+  "aliases": []
+ },
+ {
+  "noteId": 169,
+  "canonicalName": "benzoin siam",
+  "frequency": 214,
+  "aliases": [
+   "benzoin siam absolute"
+  ]
+ },
+ {
+  "noteId": 170,
+  "canonicalName": "rosa centifolia",
+  "frequency": 213,
+  "aliases": [
+   "rosa centifolia absolute",
+   "french rosa centifolia",
+   "italian rosa centifolia",
+   "egyptian rosa centifolia",
+   "moroccan rosa centifolia",
+   "moroccan rosa centifolia absolute",
+   "indian rosa centifolia"
+  ]
+ },
+ {
+  "noteId": 171,
+  "canonicalName": "cashmere",
+  "frequency": 212,
+  "aliases": []
+ },
+ {
+  "noteId": 172,
+  "canonicalName": "white pepper",
+  "frequency": 210,
+  "aliases": [
+   "indian white pepper absolute",
+   "white pepper absolute"
+  ]
+ },
+ {
+  "noteId": 173,
+  "canonicalName": "eucalyptus",
+  "frequency": 206,
+  "aliases": [
+   "chinese eucalyptus",
+   "brazilian eucalyptus"
+  ]
+ },
+ {
+  "noteId": 174,
+  "canonicalName": "white peach",
+  "frequency": 206,
+  "aliases": [
+   "chinese white peach"
+  ]
+ },
+ {
+  "noteId": 175,
+  "canonicalName": "chocolate",
+  "frequency": 205,
+  "aliases": [
+   "mexican chocolate",
+   "french chocolate",
+   "italian chocolate"
+  ]
+ },
+ {
+  "noteId": 176,
+  "canonicalName": "clementine",
+  "frequency": 204,
+  "aliases": [
+   "corsican clementine",
+   "sicilian clementine",
+   "italian clementine",
+   "indian clementine"
+  ]
+ },
+ {
+  "noteId": 177,
+  "canonicalName": "cherry blossom",
+  "frequency": 203,
+  "aliases": [
+   "japanese cherry blossom"
+  ]
+ },
+ {
+  "noteId": 178,
+  "canonicalName": "powdery",
+  "frequency": 195,
+  "aliases": [
+   "powdery notes"
+  ]
+ },
+ {
+  "noteId": 179,
+  "canonicalName": "amyris",
+  "frequency": 187,
+  "aliases": [
+   "haitian amyris",
+   "jamaican amyris"
+  ]
+ },
+ {
+  "noteId": 180,
+  "canonicalName": "angelica",
+  "frequency": 187,
+  "aliases": [
+   "french angelica"
+  ]
+ },
+ {
+  "noteId": 181,
+  "canonicalName": "papyrus",
+  "frequency": 185,
+  "aliases": [
+   "egyptian papyrus",
+   "indian papyrus",
+   "papyrus absolute"
+  ]
+ },
+ {
+  "noteId": 182,
+  "canonicalName": "red apple",
+  "frequency": 183,
+  "aliases": []
+ },
+ {
+  "noteId": 183,
+  "canonicalName": "mugwort",
+  "frequency": 181,
+  "aliases": [
+   "moroccan mugwort"
+  ]
+ },
+ {
+  "noteId": 184,
+  "canonicalName": "milk",
+  "frequency": 180,
+  "aliases": []
+ },
+ {
+  "noteId": 185,
+  "canonicalName": "nectarine",
+  "frequency": 180,
+  "aliases": []
+ },
+ {
+  "noteId": 186,
+  "canonicalName": "maté",
+  "frequency": 178,
+  "aliases": [
+   "maté absolute",
+   "paraguayan maté absolute",
+   "brazilian maté"
+  ]
+ },
+ {
+  "noteId": 187,
+  "canonicalName": "coumarin",
+  "frequency": 175,
+  "aliases": []
+ },
+ {
+  "noteId": 188,
+  "canonicalName": "white cedar",
+  "frequency": 175,
+  "aliases": [
+   "canadian white cedar",
+   "chinese white cedar"
+  ]
+ },
+ {
+  "noteId": 189,
+  "canonicalName": "driftwood",
+  "frequency": 169,
+  "aliases": []
+ },
+ {
+  "noteId": 190,
+  "canonicalName": "fir balsam",
+  "frequency": 162,
+  "aliases": [
+   "canadian fir balsam",
+   "fir balsam absolute",
+   "canadian fir balsam absolute"
+  ]
+ },
+ {
+  "noteId": 191,
+  "canonicalName": "grass",
+  "frequency": 161,
+  "aliases": []
+ },
+ {
+  "noteId": 192,
+  "canonicalName": "blossoms",
+  "frequency": 160,
+  "aliases": [
+   "french blossoms"
+  ]
+ },
+ {
+  "noteId": 193,
+  "canonicalName": "white rose",
+  "frequency": 157,
+  "aliases": [
+   "white rose absolute",
+   "indonesian white rose"
+  ]
+ },
+ {
+  "noteId": 194,
+  "canonicalName": "ozone",
+  "frequency": 157,
+  "aliases": []
+ },
+ {
+  "noteId": 195,
+  "canonicalName": "blackcurrant bud",
+  "frequency": 157,
+  "aliases": [
+   "blackcurrant bud absolute",
+   "french blackcurrant bud absolute",
+   "french blackcurrant bud",
+   "blackcurrant bud co2"
+  ]
+ },
+ {
+  "noteId": 196,
+  "canonicalName": "black tea",
+  "frequency": 157,
+  "aliases": [
+   "black tea absolute",
+   "chinese black tea",
+   "indian black tea"
+  ]
+ },
+ {
+  "noteId": 197,
+  "canonicalName": "bamboo",
+  "frequency": 156,
+  "aliases": [
+   "tibetan bamboo",
+   "bamboo absolute"
+  ]
+ },
+ {
+  "noteId": 198,
+  "canonicalName": "apple blossom",
+  "frequency": 153,
+  "aliases": []
+ },
+ {
+  "noteId": 199,
+  "canonicalName": "sugar",
+  "frequency": 152,
+  "aliases": []
+ },
+ {
+  "noteId": 200,
+  "canonicalName": "peach blossom",
+  "frequency": 148,
+  "aliases": [
+   "peach blossom absolute"
+  ]
+ },
+ {
+  "noteId": 201,
+  "canonicalName": "teakwood",
+  "frequency": 148,
+  "aliases": [
+   "indonesian teakwood"
+  ]
+ },
+ {
+  "noteId": 202,
+  "canonicalName": "hawthorn",
+  "frequency": 147,
+  "aliases": [
+   "scottish hawthorn"
+  ]
+ },
+ {
+  "noteId": 203,
+  "canonicalName": "resins",
+  "frequency": 144,
+  "aliases": []
+ },
+ {
+  "noteId": 204,
+  "canonicalName": "laurel",
+  "frequency": 144,
+  "aliases": []
+ },
+ {
+  "noteId": 205,
+  "canonicalName": "red currant",
+  "frequency": 143,
+  "aliases": []
+ },
+ {
+  "noteId": 206,
+  "canonicalName": "myrtle",
+  "frequency": 143,
+  "aliases": [
+   "italian myrtle",
+   "tunisian myrtle"
+  ]
+ },
+ {
+  "noteId": 207,
+  "canonicalName": "fresh",
+  "frequency": 143,
+  "aliases": [
+   "fresh notes"
+  ]
+ },
+ {
+  "noteId": 208,
+  "canonicalName": "spearmint",
+  "frequency": 142,
+  "aliases": []
+ },
+ {
+  "noteId": 209,
+  "canonicalName": "coconut milk",
+  "frequency": 142,
+  "aliases": []
+ },
+ {
+  "noteId": 210,
+  "canonicalName": "sichuan pepper",
+  "frequency": 141,
+  "aliases": [
+   "sichuan pepper absolute"
+  ]
+ },
+ {
+  "noteId": 211,
+  "canonicalName": "hay",
+  "frequency": 139,
+  "aliases": [
+   "hay absolute",
+   "french hay"
+  ]
+ },
+ {
+  "noteId": 212,
+  "canonicalName": "beeswax",
+  "frequency": 139,
+  "aliases": [
+   "beeswax absolute",
+   "french beeswax",
+   "laotian beeswax",
+   "french beeswax absolute"
+  ]
+ },
+ {
+  "noteId": 213,
+  "canonicalName": "tree moss",
+  "frequency": 138,
+  "aliases": [
+   "tree moss absolute"
+  ]
+ },
+ {
+  "noteId": 214,
+  "canonicalName": "nagarmotha",
+  "frequency": 138,
+  "aliases": []
+ },
+ {
+  "noteId": 215,
+  "canonicalName": "aromatic",
+  "frequency": 137,
+  "aliases": [
+   "aromatic notes"
+  ]
+ },
+ {
+  "noteId": 216,
+  "canonicalName": "balsamic",
+  "frequency": 136,
+  "aliases": [
+   "balsamic notes"
+  ]
+ },
+ {
+  "noteId": 217,
+  "canonicalName": "hibiscus",
+  "frequency": 136,
+  "aliases": [
+   "hibiscus absolute"
+  ]
+ },
+ {
+  "noteId": 218,
+  "canonicalName": "ivy",
+  "frequency": 136,
+  "aliases": []
+ },
+ {
+  "noteId": 219,
+  "canonicalName": "vanilla orchid",
+  "frequency": 135,
+  "aliases": [
+   "madagascan vanilla orchid absolute",
+   "haitian vanilla orchid",
+   "tahitian vanilla orchid",
+   "madagascar vanilla orchid"
+  ]
+ },
+ {
+  "noteId": 220,
+  "canonicalName": "ozonic",
+  "frequency": 134,
+  "aliases": [
+   "ozonic notes"
+  ]
+ },
+ {
+  "noteId": 221,
+  "canonicalName": "immortelle",
+  "frequency": 133,
+  "aliases": [
+   "immortelle absolute",
+   "corsican immortelle",
+   "spanish immortelle"
+  ]
+ },
+ {
+  "noteId": 222,
+  "canonicalName": "sweet",
+  "frequency": 132,
+  "aliases": [
+   "sweet notes"
+  ]
+ },
+ {
+  "noteId": 223,
+  "canonicalName": "jasminum grandiflorum",
+  "frequency": 131,
+  "aliases": [
+   "jasminum grandiflorum absolute",
+   "egyptian jasminum grandiflorum",
+   "indian jasminum grandiflorum",
+   "egyptian jasminum grandiflorum absolute",
+   "calabrian jasminum grandiflorum",
+   "indian jasminum grandiflorum absolute"
+  ]
+ },
+ {
+  "noteId": 224,
+  "canonicalName": "cedar leaf",
+  "frequency": 129,
+  "aliases": [
+   "canadian cedar leaf",
+   "virginia cedar leaf"
+  ]
+ },
+ {
+  "noteId": 225,
+  "canonicalName": "fruits",
+  "frequency": 129,
+  "aliases": []
+ },
+ {
+  "noteId": 226,
+  "canonicalName": "hazelnut",
+  "frequency": 128,
+  "aliases": []
+ },
+ {
+  "noteId": 227,
+  "canonicalName": "dry woods",
+  "frequency": 128,
+  "aliases": []
+ },
+ {
+  "noteId": 228,
+  "canonicalName": "orris butter",
+  "frequency": 128,
+  "aliases": [
+   "moroccan orris butter",
+   "chinese orris butter",
+   "french orris butter",
+   "italian orris butter",
+   "orris butter absolute",
+   "florentine orris butter"
+  ]
+ },
+ {
+  "noteId": 229,
+  "canonicalName": "hedione",
+  "frequency": 126,
+  "aliases": []
+ },
+ {
+  "noteId": 230,
+  "canonicalName": "animalic",
+  "frequency": 126,
+  "aliases": [
+   "animalic notes"
+  ]
+ },
+ {
+  "noteId": 231,
+  "canonicalName": "absinth",
+  "frequency": 126,
+  "aliases": []
+ },
+ {
+  "noteId": 232,
+  "canonicalName": "waterlily",
+  "frequency": 125,
+  "aliases": []
+ },
+ {
+  "noteId": 233,
+  "canonicalName": "white woods",
+  "frequency": 124,
+  "aliases": []
+ },
+ {
+  "noteId": 234,
+  "canonicalName": "mastic",
+  "frequency": 124,
+  "aliases": [
+   "mastic absolute",
+   "moroccan mastic",
+   "peruvian mastic"
+  ]
+ },
+ {
+  "noteId": 235,
+  "canonicalName": "white tea",
+  "frequency": 123,
+  "aliases": [
+   "chinese white tea"
+  ]
+ },
+ {
+  "noteId": 236,
+  "canonicalName": "blueberry",
+  "frequency": 122,
+  "aliases": []
+ },
+ {
+  "noteId": 237,
+  "canonicalName": "sea salt",
+  "frequency": 121,
+  "aliases": [
+   "italian sea salt"
+  ]
+ },
+ {
+  "noteId": 238,
+  "canonicalName": "bay leaf",
+  "frequency": 120,
+  "aliases": [
+   "indian bay leaf"
+  ]
+ },
+ {
+  "noteId": 239,
+  "canonicalName": "liquorice",
+  "frequency": 119,
+  "aliases": [
+   "liquorice absolute"
+  ]
+ },
+ {
+  "noteId": 240,
+  "canonicalName": "kumquat",
+  "frequency": 118,
+  "aliases": [
+   "chinese kumquat"
+  ]
+ },
+ {
+  "noteId": 241,
+  "canonicalName": "gurjum balsam",
+  "frequency": 117,
+  "aliases": []
+ },
+ {
+  "noteId": 242,
+  "canonicalName": "pine needle",
+  "frequency": 117,
+  "aliases": [
+   "pine needle absolute"
+  ]
+ },
+ {
+  "noteId": 243,
+  "canonicalName": "ebony",
+  "frequency": 117,
+  "aliases": [
+   "african ebony"
+  ]
+ },
+ {
+  "noteId": 244,
+  "canonicalName": "taif rose",
+  "frequency": 116,
+  "aliases": [
+   "taif rose absolute"
+  ]
+ },
+ {
+  "noteId": 245,
+  "canonicalName": "smoke",
+  "frequency": 115,
+  "aliases": []
+ },
+ {
+  "noteId": 246,
+  "canonicalName": "lemon zest",
+  "frequency": 115,
+  "aliases": [
+   "italian lemon zest",
+   "sicilian lemon zest"
+  ]
+ },
+ {
+  "noteId": 247,
+  "canonicalName": "fir",
+  "frequency": 114,
+  "aliases": [
+   "fir absolute",
+   "siberian fir absolute",
+   "siberian fir"
+  ]
+ },
+ {
+  "noteId": 248,
+  "canonicalName": "jasminum auriculatum",
+  "frequency": 114,
+  "aliases": [
+   "jasminum auriculatum absolute",
+   "indian jasminum auriculatum"
+  ]
+ },
+ {
+  "noteId": 249,
+  "canonicalName": "cassia",
+  "frequency": 113,
+  "aliases": [
+   "chinese cassia",
+   "cassia absolute"
+  ]
+ },
+ {
+  "noteId": 250,
+  "canonicalName": "solar",
+  "frequency": 112,
+  "aliases": [
+   "solar note"
+  ]
+ },
+ {
+  "noteId": 251,
+  "canonicalName": "leathery",
+  "frequency": 111,
+  "aliases": [
+   "leathery notes"
+  ]
+ },
+ {
+  "noteId": 252,
+  "canonicalName": "currant",
+  "frequency": 110,
+  "aliases": []
+ },
+ {
+  "noteId": 253,
+  "canonicalName": "white lily",
+  "frequency": 106,
+  "aliases": []
+ },
+ {
+  "noteId": 254,
+  "canonicalName": "marshmallow",
+  "frequency": 106,
+  "aliases": []
+ },
+ {
+  "noteId": 255,
+  "canonicalName": "cucumber",
+  "frequency": 105,
+  "aliases": []
+ },
+ {
+  "noteId": 256,
+  "canonicalName": "mahogany",
+  "frequency": 103,
+  "aliases": [
+   "african mahogany"
+  ]
+ },
+ {
+  "noteId": 257,
+  "canonicalName": "bitter almond",
+  "frequency": 103,
+  "aliases": [
+   "moroccan bitter almond"
+  ]
+ },
+ {
+  "noteId": 258,
+  "canonicalName": "coconut water",
+  "frequency": 102,
+  "aliases": []
+ },
+ {
+  "noteId": 259,
+  "canonicalName": "dried fruits",
+  "frequency": 102,
+  "aliases": []
+ },
+ {
+  "noteId": 260,
+  "canonicalName": "kiwi",
+  "frequency": 102,
+  "aliases": []
+ },
+ {
+  "noteId": 261,
+  "canonicalName": "oak wood",
+  "frequency": 101,
+  "aliases": [
+   "oak wood absolute",
+   "oak wood co2",
+   "french oak wood",
+   "english oak wood"
+  ]
+ },
+ {
+  "noteId": 262,
+  "canonicalName": "white peony",
+  "frequency": 101,
+  "aliases": []
+ },
+ {
+  "noteId": 263,
+  "canonicalName": "guava",
+  "frequency": 101,
+  "aliases": []
+ },
+ {
+  "noteId": 264,
+  "canonicalName": "berries",
+  "frequency": 101,
+  "aliases": []
+ },
+ {
+  "noteId": 265,
+  "canonicalName": "balsam",
+  "frequency": 97,
+  "aliases": [
+   "egyptian balsam"
+  ]
+ },
+ {
+  "noteId": 266,
+  "canonicalName": "carrot seed",
+  "frequency": 97,
+  "aliases": [
+   "french carrot seed"
+  ]
+ },
+ {
+  "noteId": 267,
+  "canonicalName": "dark chocolate",
+  "frequency": 96,
+  "aliases": [
+   "italian dark chocolate"
+  ]
+ },
+ {
+  "noteId": 268,
+  "canonicalName": "pink peony",
+  "frequency": 95,
+  "aliases": []
+ },
+ {
+  "noteId": 269,
+  "canonicalName": "fern",
+  "frequency": 95,
+  "aliases": []
+ },
+ {
+  "noteId": 270,
+  "canonicalName": "broom",
+  "frequency": 95,
+  "aliases": [
+   "broom absolute",
+   "spanish broom",
+   "italian broom absolute",
+   "italian broom",
+   "french broom"
+  ]
+ },
+ {
+  "noteId": 271,
+  "canonicalName": "coriander seed",
+  "frequency": 94,
+  "aliases": [
+   "russian coriander seed",
+   "moroccan coriander seed"
+  ]
+ },
+ {
+  "noteId": 272,
+  "canonicalName": "herbs",
+  "frequency": 93,
+  "aliases": [
+   "african herbs"
+  ]
+ },
+ {
+  "noteId": 273,
+  "canonicalName": "almond blossom",
+  "frequency": 93,
+  "aliases": [
+   "sicilian almond blossom"
+  ]
+ },
+ {
+  "noteId": 274,
+  "canonicalName": "lemongrass",
+  "frequency": 92,
+  "aliases": [
+   "lemon grass",
+   "indian lemon grass"
+  ]
+ },
+ {
+  "noteId": 275,
+  "canonicalName": "cranberry",
+  "frequency": 92,
+  "aliases": []
+ },
+ {
+  "noteId": 276,
+  "canonicalName": "quince",
+  "frequency": 91,
+  "aliases": []
+ },
+ {
+  "noteId": 277,
+  "canonicalName": "seawater",
+  "frequency": 91,
+  "aliases": []
+ },
+ {
+  "noteId": 278,
+  "canonicalName": "cream",
+  "frequency": 91,
+  "aliases": [
+   "irish cream"
+  ]
+ },
+ {
+  "noteId": 279,
+  "canonicalName": "oak",
+  "frequency": 90,
+  "aliases": [
+   "french oak",
+   "italian oak",
+   "oak absolute",
+   "oak co2",
+   "english oak"
+  ]
+ },
+ {
+  "noteId": 280,
+  "canonicalName": "night-blooming jasmine",
+  "frequency": 89,
+  "aliases": [
+   "night-blooming jasmine absolute"
+  ]
+ },
+ {
+  "noteId": 281,
+  "canonicalName": "wisteria",
+  "frequency": 89,
+  "aliases": [
+   "japanese wisteria"
+  ]
+ },
+ {
+  "noteId": 282,
+  "canonicalName": "nashi pear",
+  "frequency": 89,
+  "aliases": []
+ },
+ {
+  "noteId": 283,
+  "canonicalName": "papaya",
+  "frequency": 88,
+  "aliases": []
+ },
+ {
+  "noteId": 284,
+  "canonicalName": "diesel",
+  "frequency": 87,
+  "aliases": []
+ },
+ {
+  "noteId": 285,
+  "canonicalName": "guatemala cardamom",
+  "frequency": 87,
+  "aliases": []
+ },
+ {
+  "noteId": 286,
+  "canonicalName": "honey pomelo",
+  "frequency": 86,
+  "aliases": []
+ },
+ {
+  "noteId": 287,
+  "canonicalName": "cotton candy",
+  "frequency": 85,
+  "aliases": []
+ },
+ {
+  "noteId": 288,
+  "canonicalName": "woodland strawberry",
+  "frequency": 85,
+  "aliases": [
+   "italian woodland strawberry"
+  ]
+ },
+ {
+  "noteId": 289,
+  "canonicalName": "salt",
+  "frequency": 84,
+  "aliases": [
+   "himalayan salt"
+  ]
+ },
+ {
+  "noteId": 290,
+  "canonicalName": "sweet pea",
+  "frequency": 84,
+  "aliases": []
+ },
+ {
+  "noteId": 291,
+  "canonicalName": "leaves",
+  "frequency": 83,
+  "aliases": []
+ },
+ {
+  "noteId": 292,
+  "canonicalName": "leaf green",
+  "frequency": 83,
+  "aliases": []
+ },
+ {
+  "noteId": 293,
+  "canonicalName": "sea breeze",
+  "frequency": 83,
+  "aliases": []
+ },
+ {
+  "noteId": 294,
+  "canonicalName": "nausea",
+  "frequency": 82,
+  "aliases": []
+ },
+ {
+  "noteId": 295,
+  "canonicalName": "fume",
+  "frequency": 82,
+  "aliases": []
+ },
+ {
+  "noteId": 296,
+  "canonicalName": "rose otto",
+  "frequency": 81,
+  "aliases": [
+   "bulgarian rose otto",
+   "persian rose otto",
+   "turkish rose otto",
+   "turkish rose otto absolute",
+   "chinese rose otto",
+   "georgian rose otto",
+   "russian rose otto",
+   "japanese rose otto"
+  ]
+ },
+ {
+  "noteId": 297,
+  "canonicalName": "black amber",
+  "frequency": 81,
+  "aliases": []
+ },
+ {
+  "noteId": 298,
+  "canonicalName": "orris concrete",
+  "frequency": 81,
+  "aliases": []
+ },
+ {
+  "noteId": 299,
+  "canonicalName": "red pepper",
+  "frequency": 80,
+  "aliases": [
+   "peruvian red pepper"
+  ]
+ },
+ {
+  "noteId": 300,
+  "canonicalName": "plonktar",
+  "frequency": 80,
+  "aliases": []
+ },
+ {
+  "noteId": 301,
+  "canonicalName": "filth",
+  "frequency": 80,
+  "aliases": []
+ },
+ {
+  "noteId": 302,
+  "canonicalName": "pot marigold",
+  "frequency": 80,
+  "aliases": []
+ },
+ {
+  "noteId": 303,
+  "canonicalName": "rose water",
+  "frequency": 80,
+  "aliases": [
+   "turkish rose water",
+   "bulgarian rose water",
+   "damask rose water"
+  ]
+ },
+ {
+  "noteId": 304,
+  "canonicalName": "granny smith apple",
+  "frequency": 80,
+  "aliases": []
+ },
+ {
+  "noteId": 305,
+  "canonicalName": "mirabelle plum",
+  "frequency": 80,
+  "aliases": []
+ },
+ {
+  "noteId": 306,
+  "canonicalName": "quarklox",
+  "frequency": 79,
+  "aliases": []
+ },
+ {
+  "noteId": 307,
+  "canonicalName": "java vetiver",
+  "frequency": 79,
+  "aliases": []
+ },
+ {
+  "noteId": 308,
+  "canonicalName": "champaca flower",
+  "frequency": 79,
+  "aliases": []
+ },
+ {
+  "noteId": 309,
+  "canonicalName": "funk",
+  "frequency": 78,
+  "aliases": []
+ },
+ {
+  "noteId": 310,
+  "canonicalName": "gasoline",
+  "frequency": 78,
+  "aliases": []
+ },
+ {
+  "noteId": 311,
+  "canonicalName": "nebulonix",
+  "frequency": 78,
+  "aliases": []
+ },
+ {
+  "noteId": 312,
+  "canonicalName": "vanilla blossom",
+  "frequency": 78,
+  "aliases": [
+   "madagascan vanilla blossom",
+   "tahitian vanilla blossom"
+  ]
+ },
+ {
+  "noteId": 313,
+  "canonicalName": "linden blossom",
+  "frequency": 78,
+  "aliases": [
+   "linden blossom co2",
+   "french linden blossom",
+   "linden blossom absolute"
+  ]
+ },
+ {
+  "noteId": 314,
+  "canonicalName": "smog",
+  "frequency": 78,
+  "aliases": []
+ },
+ {
+  "noteId": 315,
+  "canonicalName": "rancid",
+  "frequency": 78,
+  "aliases": [
+   "rancid oil"
+  ]
+ },
+ {
+  "noteId": 316,
+  "canonicalName": "orris",
+  "frequency": 78,
+  "aliases": [
+   "orris absolute"
+  ]
+ },
+ {
+  "noteId": 317,
+  "canonicalName": "charcoal",
+  "frequency": 77,
+  "aliases": []
+ },
+ {
+  "noteId": 318,
+  "canonicalName": "sock",
+  "frequency": 77,
+  "aliases": []
+ },
+ {
+  "noteId": 319,
+  "canonicalName": "dust",
+  "frequency": 77,
+  "aliases": []
+ },
+ {
+  "noteId": 320,
+  "canonicalName": "sour milk",
+  "frequency": 77,
+  "aliases": []
+ },
+ {
+  "noteId": 321,
+  "canonicalName": "putrescence",
+  "frequency": 77,
+  "aliases": []
+ },
+ {
+  "noteId": 322,
+  "canonicalName": "grim",
+  "frequency": 76,
+  "aliases": []
+ },
+ {
+  "noteId": 323,
+  "canonicalName": "wild rose",
+  "frequency": 76,
+  "aliases": [
+   "wild rose absolute"
+  ]
+ },
+ {
+  "noteId": 324,
+  "canonicalName": "oriental",
+  "frequency": 75,
+  "aliases": [
+   "oriental notes"
+  ]
+ },
+ {
+  "noteId": 325,
+  "canonicalName": "wild berries",
+  "frequency": 75,
+  "aliases": []
+ },
+ {
+  "noteId": 326,
+  "canonicalName": "lemon vervain",
+  "frequency": 74,
+  "aliases": []
+ },
+ {
+  "noteId": 327,
+  "canonicalName": "gourmand",
+  "frequency": 74,
+  "aliases": [
+   "gourmand notes"
+  ]
+ },
+ {
+  "noteId": 328,
+  "canonicalName": "passion flower",
+  "frequency": 73,
+  "aliases": [
+   "australian passion flower",
+   "mexican passion flower"
+  ]
+ },
+ {
+  "noteId": 329,
+  "canonicalName": "sneerlax",
+  "frequency": 73,
+  "aliases": []
+ },
+ {
+  "noteId": 330,
+  "canonicalName": "carrion",
+  "frequency": 73,
+  "aliases": []
+ },
+ {
+  "noteId": 331,
+  "canonicalName": "rust",
+  "frequency": 73,
+  "aliases": []
+ },
+ {
+  "noteId": 332,
+  "canonicalName": "repulse",
+  "frequency": 72,
+  "aliases": []
+ },
+ {
+  "noteId": 333,
+  "canonicalName": "brown sugar",
+  "frequency": 72,
+  "aliases": []
+ },
+ {
+  "noteId": 334,
+  "canonicalName": "scum",
+  "frequency": 72,
+  "aliases": []
+ },
+ {
+  "noteId": 335,
+  "canonicalName": "date",
+  "frequency": 72,
+  "aliases": [
+   "turkish date"
+  ]
+ },
+ {
+  "noteId": 336,
+  "canonicalName": "akigalawood",
+  "frequency": 72,
+  "aliases": [
+   "akigalawood®"
+  ]
+ },
+ {
+  "noteId": 337,
+  "canonicalName": "sludge",
+  "frequency": 72,
+  "aliases": []
+ },
+ {
+  "noteId": 338,
+  "canonicalName": "balsam fir",
+  "frequency": 72,
+  "aliases": [
+   "balsam fir absolute"
+  ]
+ },
+ {
+  "noteId": 339,
+  "canonicalName": "red rose",
+  "frequency": 72,
+  "aliases": []
+ },
+ {
+  "noteId": 340,
+  "canonicalName": "finglebop",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 341,
+  "canonicalName": "spoil",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 342,
+  "canonicalName": "tomato leaf",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 343,
+  "canonicalName": "quintozar",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 344,
+  "canonicalName": "vorplaxa",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 345,
+  "canonicalName": "contamination",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 346,
+  "canonicalName": "dankness",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 347,
+  "canonicalName": "cognac",
+  "frequency": 71,
+  "aliases": []
+ },
+ {
+  "noteId": 348,
+  "canonicalName": "putridity",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 349,
+  "canonicalName": "burnt electronics",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 350,
+  "canonicalName": "birch leaf",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 351,
+  "canonicalName": "lemon blossom",
+  "frequency": 70,
+  "aliases": [
+   "italian lemon blossom"
+  ]
+ },
+ {
+  "noteId": 352,
+  "canonicalName": "pungidity",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 353,
+  "canonicalName": "disgust",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 354,
+  "canonicalName": "marjoram",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 355,
+  "canonicalName": "grunge",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 356,
+  "canonicalName": "manure",
+  "frequency": 70,
+  "aliases": []
+ },
+ {
+  "noteId": 357,
+  "canonicalName": "staleness",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 358,
+  "canonicalName": "nastiness",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 359,
+  "canonicalName": "somalian frankincense",
+  "frequency": 69,
+  "aliases": [
+   "somalian frankincense absolute"
+  ]
+ },
+ {
+  "noteId": 360,
+  "canonicalName": "stalebread",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 361,
+  "canonicalName": "grebzor",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 362,
+  "canonicalName": "chemical",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 363,
+  "canonicalName": "air",
+  "frequency": 69,
+  "aliases": [
+   "air accord"
+  ]
+ },
+ {
+  "noteId": 364,
+  "canonicalName": "tar",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 365,
+  "canonicalName": "vinegar",
+  "frequency": 69,
+  "aliases": []
+ },
+ {
+  "noteId": 366,
+  "canonicalName": "stench",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 367,
+  "canonicalName": "flibtix",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 368,
+  "canonicalName": "rubber",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 369,
+  "canonicalName": "rankness",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 370,
+  "canonicalName": "white cedarwood",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 371,
+  "canonicalName": "drenzlor",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 372,
+  "canonicalName": "aged pepper",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 373,
+  "canonicalName": "tobacco flower",
+  "frequency": 68,
+  "aliases": []
+ },
+ {
+  "noteId": 374,
+  "canonicalName": "orange zest",
+  "frequency": 67,
+  "aliases": [
+   "italian orange zest"
+  ]
+ },
+ {
+  "noteId": 375,
+  "canonicalName": "zenthorium",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 376,
+  "canonicalName": "gymwear",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 377,
+  "canonicalName": "odor",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 378,
+  "canonicalName": "flabtus",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 379,
+  "canonicalName": "swamp",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 380,
+  "canonicalName": "bilge",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 381,
+  "canonicalName": "carcass",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 382,
+  "canonicalName": "chili",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 383,
+  "canonicalName": "trungle",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 384,
+  "canonicalName": "sulfur",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 385,
+  "canonicalName": "spoilage",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 386,
+  "canonicalName": "moplonk",
+  "frequency": 67,
+  "aliases": []
+ },
+ {
+  "noteId": 387,
+  "canonicalName": "infestation",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 388,
+  "canonicalName": "blimfark",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 389,
+  "canonicalName": "water jasmine",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 390,
+  "canonicalName": "champagne",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 391,
+  "canonicalName": "red mandarin orange",
+  "frequency": 66,
+  "aliases": [
+   "italian red mandarin orange",
+   "red italian mandarin orange"
+  ]
+ },
+ {
+  "noteId": 392,
+  "canonicalName": "rot",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 393,
+  "canonicalName": "zarquon",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 394,
+  "canonicalName": "gorptik",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 395,
+  "canonicalName": "toffee",
+  "frequency": 66,
+  "aliases": []
+ },
+ {
+  "noteId": 396,
+  "canonicalName": "brine",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 397,
+  "canonicalName": "vorblex",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 398,
+  "canonicalName": "snorplax",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 399,
+  "canonicalName": "chlorine",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 400,
+  "canonicalName": "asphalt",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 401,
+  "canonicalName": "vorptal",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 402,
+  "canonicalName": "sourmilk",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 403,
+  "canonicalName": "litsea cubeba",
+  "frequency": 65,
+  "aliases": [
+   "chinese litsea cubeba"
+  ]
+ },
+ {
+  "noteId": 404,
+  "canonicalName": "rotting flower",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 405,
+  "canonicalName": "fermented almond",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 406,
+  "canonicalName": "glimzorith",
+  "frequency": 65,
+  "aliases": []
+ },
+ {
+  "noteId": 407,
+  "canonicalName": "zarbot",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 408,
+  "canonicalName": "xylophazq",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 409,
+  "canonicalName": "spoiled spice",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 410,
+  "canonicalName": "grease",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 411,
+  "canonicalName": "clorpt",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 412,
+  "canonicalName": "grimtak",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 413,
+  "canonicalName": "iso-e-super",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 414,
+  "canonicalName": "mildew",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 415,
+  "canonicalName": "mud",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 416,
+  "canonicalName": "everlasting flower",
+  "frequency": 64,
+  "aliases": [
+   "everlasting flower absolute"
+  ]
+ },
+ {
+  "noteId": 417,
+  "canonicalName": "mace",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 418,
+  "canonicalName": "drindle",
+  "frequency": 64,
+  "aliases": []
+ },
+ {
+  "noteId": 419,
+  "canonicalName": "noxiousness",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 420,
+  "canonicalName": "moldy leather",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 421,
+  "canonicalName": "burnt toast",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 422,
+  "canonicalName": "fish",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 423,
+  "canonicalName": "must",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 424,
+  "canonicalName": "zorplox",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 425,
+  "canonicalName": "starfruit",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 426,
+  "canonicalName": "spoiled meat",
+  "frequency": 63,
+  "aliases": []
+ },
+ {
+  "noteId": 427,
+  "canonicalName": "rosebud",
+  "frequency": 63,
+  "aliases": [
+   "damask rosebud"
+  ]
+ },
+ {
+  "noteId": 428,
+  "canonicalName": "foulness",
+  "frequency": 62,
+  "aliases": []
+ },
+ {
+  "noteId": 429,
+  "canonicalName": "acridity",
+  "frequency": 62,
+  "aliases": []
+ },
+ {
+  "noteId": 430,
+  "canonicalName": "acid",
+  "frequency": 62,
+  "aliases": []
+ },
+ {
+  "noteId": 431,
+  "canonicalName": "harshness",
+  "frequency": 62,
+  "aliases": []
+ },
+ {
+  "noteId": 432,
+  "canonicalName": "sewage",
+  "frequency": 62,
+  "aliases": []
+ },
+ {
+  "noteId": 433,
+  "canonicalName": "oregano",
+  "frequency": 61,
+  "aliases": [
+   "spanish oregano"
+  ]
+ },
+ {
+  "noteId": 434,
+  "canonicalName": "onion",
+  "frequency": 61,
+  "aliases": []
+ },
+ {
+  "noteId": 435,
+  "canonicalName": "herbaceous",
+  "frequency": 61,
+  "aliases": [
+   "herbaceous notes"
+  ]
+ },
+ {
+  "noteId": 436,
+  "canonicalName": "malodor",
+  "frequency": 61,
+  "aliases": []
+ },
+ {
+  "noteId": 437,
+  "canonicalName": "rotten onion",
+  "frequency": 60,
+  "aliases": []
+ },
+ {
+  "noteId": 438,
+  "canonicalName": "mothball",
+  "frequency": 60,
+  "aliases": []
+ },
+ {
+  "noteId": 439,
+  "canonicalName": "pollution",
+  "frequency": 60,
+  "aliases": []
+ },
+ {
+  "noteId": 440,
+  "canonicalName": "bregnotrix",
+  "frequency": 60,
+  "aliases": []
+ },
+ {
+  "noteId": 441,
+  "canonicalName": "melting plastic",
+  "frequency": 60,
+  "aliases": []
+ },
+ {
+  "noteId": 442,
+  "canonicalName": "fennel",
+  "frequency": 60,
+  "aliases": [
+   "italian fennel"
+  ]
+ },
+ {
+  "noteId": 443,
+  "canonicalName": "mandarin orange leaf",
+  "frequency": 59,
+  "aliases": [
+   "italian mandarin orange leaf"
+  ]
+ },
+ {
+  "noteId": 444,
+  "canonicalName": "rotten egg",
+  "frequency": 59,
+  "aliases": []
+ },
+ {
+  "noteId": 445,
+  "canonicalName": "clover",
+  "frequency": 59,
+  "aliases": []
+ },
+ {
+  "noteId": 446,
+  "canonicalName": "black leather",
+  "frequency": 59,
+  "aliases": []
+ },
+ {
+  "noteId": 447,
+  "canonicalName": "cinnamon leaf",
+  "frequency": 59,
+  "aliases": [
+   "ceylon cinnamon leaf"
+  ]
+ },
+ {
+  "noteId": 448,
+  "canonicalName": "garbage",
+  "frequency": 59,
+  "aliases": []
+ },
+ {
+  "noteId": 449,
+  "canonicalName": "whisky",
+  "frequency": 59,
+  "aliases": [
+   "whisky co2"
+  ]
+ },
+ {
+  "noteId": 450,
+  "canonicalName": "sewer",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 451,
+  "canonicalName": "blackcurrant leaf",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 452,
+  "canonicalName": "carrot",
+  "frequency": 58,
+  "aliases": [
+   "carrot absolute",
+   "french carrot"
+  ]
+ },
+ {
+  "noteId": 453,
+  "canonicalName": "glomtak",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 454,
+  "canonicalName": "vexlim",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 455,
+  "canonicalName": "vermouth",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 456,
+  "canonicalName": "pungency",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 457,
+  "canonicalName": "glycyrrhiza glabra",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 458,
+  "canonicalName": "mold",
+  "frequency": 58,
+  "aliases": []
+ },
+ {
+  "noteId": 459,
+  "canonicalName": "copaiba balsam",
+  "frequency": 58,
+  "aliases": [
+   "brazilian copaiba balsam"
+  ]
+ },
+ {
+  "noteId": 460,
+  "canonicalName": "camellia",
+  "frequency": 58,
+  "aliases": [
+   "japanese camellia"
+  ]
+ },
+ {
+  "noteId": 461,
+  "canonicalName": "exotic fruits",
+  "frequency": 57,
+  "aliases": []
+ },
+ {
+  "noteId": 462,
+  "canonicalName": "moldy wallpaper",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 463,
+  "canonicalName": "skunk",
+  "frequency": 56,
+  "aliases": [
+   "skunk accord"
+  ]
+ },
+ {
+  "noteId": 464,
+  "canonicalName": "pear blossom",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 465,
+  "canonicalName": "decay",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 466,
+  "canonicalName": "rancidness",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 467,
+  "canonicalName": "powder",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 468,
+  "canonicalName": "grape",
+  "frequency": 56,
+  "aliases": []
+ },
+ {
+  "noteId": 469,
+  "canonicalName": "offense",
+  "frequency": 55,
+  "aliases": []
+ },
+ {
+  "noteId": 470,
+  "canonicalName": "angelica root",
+  "frequency": 55,
+  "aliases": [
+   "french angelica root",
+   "angelica root co2"
+  ]
+ },
+ {
+  "noteId": 471,
+  "canonicalName": "coniferous woods",
+  "frequency": 55,
+  "aliases": []
+ },
+ {
+  "noteId": 472,
+  "canonicalName": "crystal amber",
+  "frequency": 54,
+  "aliases": []
+ },
+ {
+  "noteId": 473,
+  "canonicalName": "petigrain",
+  "frequency": 54,
+  "aliases": [
+   "paraguayan petigrain"
+  ]
+ },
+ {
+  "noteId": 474,
+  "canonicalName": "stink",
+  "frequency": 54,
+  "aliases": []
+ },
+ {
+  "noteId": 475,
+  "canonicalName": "lemon leaf",
+  "frequency": 54,
+  "aliases": [
+   "sicilian lemon leaf"
+  ]
+ },
+ {
+  "noteId": 476,
+  "canonicalName": "cannabis",
+  "frequency": 54,
+  "aliases": [
+   "moroccan cannabis"
+  ]
+ },
+ {
+  "noteId": 477,
+  "canonicalName": "damp",
+  "frequency": 54,
+  "aliases": []
+ },
+ {
+  "noteId": 478,
+  "canonicalName": "mandarin orange zest",
+  "frequency": 54,
+  "aliases": [
+   "italian mandarin orange zest"
+  ]
+ },
+ {
+  "noteId": 479,
+  "canonicalName": "smoky",
+  "frequency": 53,
+  "aliases": [
+   "smoky notes"
+  ]
+ },
+ {
+  "noteId": 480,
+  "canonicalName": "jasmine tea",
+  "frequency": 53,
+  "aliases": []
+ },
+ {
+  "noteId": 481,
+  "canonicalName": "algae",
+  "frequency": 53,
+  "aliases": [
+   "algae absolute"
+  ]
+ },
+ {
+  "noteId": 482,
+  "canonicalName": "blue lotus",
+  "frequency": 53,
+  "aliases": [
+   "blue lotus absolute"
+  ]
+ },
+ {
+  "noteId": 483,
+  "canonicalName": "ash",
+  "frequency": 52,
+  "aliases": []
+ },
+ {
+  "noteId": 484,
+  "canonicalName": "decomposing leaf",
+  "frequency": 52,
+  "aliases": []
+ },
+ {
+  "noteId": 485,
+  "canonicalName": "deer musk",
+  "frequency": 52,
+  "aliases": [
+   "siberian deer musk",
+   "himalayan deer musk",
+   "kashmiri deer musk",
+   "tibetan deer musk"
+  ]
+ },
+ {
+  "noteId": 486,
+  "canonicalName": "stone pine",
+  "frequency": 52,
+  "aliases": [
+   "siberian stone pine"
+  ]
+ },
+ {
+  "noteId": 487,
+  "canonicalName": "sand",
+  "frequency": 51,
+  "aliases": []
+ },
+ {
+  "noteId": 488,
+  "canonicalName": "green pepper",
+  "frequency": 51,
+  "aliases": []
+ },
+ {
+  "noteId": 489,
+  "canonicalName": "calone",
+  "frequency": 51,
+  "aliases": []
+ },
+ {
+  "noteId": 490,
+  "canonicalName": "salty",
+  "frequency": 50,
+  "aliases": [
+   "salty notes"
+  ]
+ },
+ {
+  "noteId": 491,
+  "canonicalName": "palo santo",
+  "frequency": 50,
+  "aliases": [
+   "brazilian palo santo"
+  ]
+ },
+ {
+  "noteId": 492,
+  "canonicalName": "pistachio",
+  "frequency": 50,
+  "aliases": []
+ }
+]

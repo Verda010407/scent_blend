@@ -1,0 +1,9 @@
+{
+ "raw_rows": 59325,
+ "rows_with_all_tiers_and_2plus_vocab_notes": 31043,
+ "rows_with_accords": 21187,
+ "unique_normalized_notes": 2951,
+ "vocab_size": 493,
+ "input_dim": 1479,
+ "mean_notes_per_perfume": 9.714460372924805
+}
